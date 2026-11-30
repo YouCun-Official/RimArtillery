@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding">
+    <defName>RA_Turret_M1897_75mm</defName>
+    <label>M1897 75mm field gun</label>
+    <description>A classic 75mm quick-firing field gun equipped with a hydro-pneumatic recoil mechanism, delivering rapid fire, long range, and tighter dispersion than standard mortars.</description>
+    <size>(2,2)</size>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>80</costStuffCount>
+    <costList>
+      <Steel>120</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>4500</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_M1897_75mm</turretGunDef>
+      <turretBurstWarmupTime>3.0</turretBurstWarmupTime>
+      <turretBurstCooldownTime>18.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_M1897_75mm</defName>
+    <label>M1897 75mm field gun</label>
+    <description>A 75mm quick-firing field gun barrel mounted on a hydro-pneumatic recoil cradle.</description>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_75mmFieldShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>3.0</warmupTime>
+        <forcedMissRadius>7.0</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>7.0</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>35</minRange>
+        <range>650</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>16</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

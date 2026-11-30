@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimArtillery</name>
+  <author>Lannuo</author>
+  <packageId>Lannuo.RimArtillery</packageId>
+  <supportedVersions>
+    <li>1.5</li>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>CETeam.CombatExtended</li>
+  </loadAfter>
+  <description>RimArtillery brings historic and classic artillery to the rim, starting with the French M1897 75mm field gun. In vanilla, crews can fire without stocking shells or replacing barrels. Enable Combat Extended to load caliber-specific ammunition and use its ballistics system.
+
+[AI-assisted]</description>
+</ModMetaData>

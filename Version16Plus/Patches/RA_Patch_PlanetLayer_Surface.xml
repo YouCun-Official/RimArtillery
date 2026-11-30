@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="RA_BaseArtilleryBuilding"]/comps/li[@Class="CompProperties_Mannable"]</xpath>
+    <value>
+      <planetLayerWhitelist>
+        <li>Surface</li>
+      </planetLayerWhitelist>
+    </value>
+  </Operation>
+</Patch>

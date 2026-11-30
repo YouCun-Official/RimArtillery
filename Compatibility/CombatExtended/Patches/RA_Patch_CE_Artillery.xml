@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Shared artillery building -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[@Name="RA_BaseArtilleryBuilding"]/thingClass</xpath>
+    <value>
+      <thingClass>CombatExtended.Building_TurretGunCE</thingClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="RA_BaseArtilleryBuilding"]/building</xpath>
+    <value>
+      <spawnedConceptLearnOpportunity>CE_MortarDirectFire</spawnedConceptLearnOpportunity>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[@Name="RA_BaseArtilleryBuilding"]/tradeTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[@Name="RA_BaseArtilleryBuilding"]</xpath>
+      <value>
+        <tradeTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="RA_BaseArtilleryBuilding"]/tradeTags</xpath>
+    <value>
+      <li>CE_Turret</li>
+    </value>
+  </Operation>
+  <!-- M1897 emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M1897_75mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>14000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M1897_75mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M1897_75mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>4.0</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- M1897 gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.75</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>4.2</reloadTime>
+        <ammoSet>RA_AmmoSet_75mmFieldShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1897_75mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_75mmFieldShell_HE</defaultProjectile>
+          <warmupTime>4.0</warmupTime>
+          <minRange>40</minRange>
+          <range>850</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>16</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+</Patch>

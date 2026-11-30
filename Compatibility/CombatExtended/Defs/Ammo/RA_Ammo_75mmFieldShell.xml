@@ -1,0 +1,815 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>RA_Ammo75mmFieldShells</defName>
+    <label>75mm field shell</label>
+    <parent>AmmoShells</parent>
+    <iconPath>UI/Icons/ThingCategories/CaliberCannon</iconPath>
+  </ThingCategoryDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>RA_AmmoSet_75mmFieldShell</defName>
+    <label>75mm field shells</label>
+    <isMortarAmmoSet>true</isMortarAmmoSet>
+    <similarTo>AmmoSet_ArtilleryShell</similarTo>
+    <ammoTypes>
+      <RA_Ammo_75mmFieldShell_HE>RA_Bullet_75mmFieldShell_HE</RA_Ammo_75mmFieldShell_HE>
+      <RA_Ammo_75mmFieldShell_HE_HFuzed>RA_Bullet_75mmFieldShell_HE_HFuzed</RA_Ammo_75mmFieldShell_HE_HFuzed>
+      <RA_Ammo_75mmFieldShell_Incendiary>RA_Bullet_75mmFieldShell_Incendiary</RA_Ammo_75mmFieldShell_Incendiary>
+      <RA_Ammo_75mmFieldShell_EMP>RA_Bullet_75mmFieldShell_EMP</RA_Ammo_75mmFieldShell_EMP>
+      <RA_Ammo_75mmFieldShell_Firefoam>RA_Bullet_75mmFieldShell_Firefoam</RA_Ammo_75mmFieldShell_Firefoam>
+      <RA_Ammo_75mmFieldShell_Smoke>RA_Bullet_75mmFieldShell_Smoke</RA_Ammo_75mmFieldShell_Smoke>
+      <RA_Ammo_75mmFieldShell_Antigrain>RA_Bullet_75mmFieldShell_Antigrain</RA_Ammo_75mmFieldShell_Antigrain>
+      <RA_Ammo_75mmFieldShell_Toxic MayRequire="Ludeon.RimWorld.Biotech">RA_Bullet_75mmFieldShell_Toxic</RA_Ammo_75mmFieldShell_Toxic>
+      <RA_Ammo_75mmFieldShell_Deadlife MayRequire="Ludeon.RimWorld.Anomaly">RA_Bullet_75mmFieldShell_Deadlife</RA_Ammo_75mmFieldShell_Deadlife>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef Class="CombatExtended.AmmoDef" Name="RA_75mmFieldShellBase" ParentName="HeavyAmmoBase" Abstract="True">
+    <description>Low-velocity shell designed to be fired from a 75mm field gun.</description>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>RA_Ammo75mmFieldShells</li>
+    </thingCategories>
+    <stackLimit>25</stackLimit>
+    <cookOffFlashScale>30</cookOffFlashScale>
+    <cookOffSound>MortarBomb_Explode</cookOffSound>
+    <isMortarAmmo>true</isMortarAmmo>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" Name="RA_75mmFieldShellCraftableBase" ParentName="RA_75mmFieldShellBase" Abstract="True">
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting_TableMachining</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Name="RA_Base75mmFieldShellProjectile" ParentName="BaseExplosiveBullet" Abstract="True">
+    <thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+    <graphicData>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>0</speed>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <flyOverhead>true</flyOverhead>
+      <dropsCasings>false</dropsCasings>
+      <gravityFactor>5</gravityFactor>
+      <shellingProps>
+        <iconPath>Things/WorldObjects/Munitions/Mortar</iconPath>
+        <tilesPerTick>0.06</tilesPerTick>
+        <range>15</range>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <!-- HE -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_75mmFieldShellCraftableBase">
+    <defName>RA_Ammo_75mmFieldShell_HE</defName>
+    <label>75mm field shell (HE)</label>
+    <description>A high-explosive round for a 75mm field gun. It bursts on impact, scattering fragments around the point of impact.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/HE</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>5.8</Mass>
+      <Bulk>11.5</Bulk>
+    </statBases>
+    <ammoClass>GrenadeHE</ammoClass>
+    <detonateProjectile>RA_Bullet_75mmFieldShell_HE</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base75mmFieldShellProjectile">
+    <defName>RA_Bullet_75mmFieldShell_HE</defName>
+    <label>75mm field shell (HE)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/HE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>115</damageAmountBase>
+      <explosionRadius>2.2</explosionRadius>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Large>22</Fragment_Large>
+          <Fragment_Small>15</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+  </ThingDef>
+  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_75mmFieldShell_HE</defName>
+    <label>make 75mm field shell (HE) x5</label>
+    <description>Make five 75mm field shells (HE).</description>
+    <jobString>Making 75mm field shells (HE).</jobString>
+    <workAmount>11500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>68</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_75mmFieldShell_HE>5</RA_Ammo_75mmFieldShell_HE>
+    </products>
+  </RecipeDef>
+  <!-- Airburst -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_75mmFieldShellCraftableBase">
+    <defName>RA_Ammo_75mmFieldShell_HE_HFuzed</defName>
+    <label>75mm field shell (airburst HE)</label>
+    <description>A high-explosive round for a 75mm field gun. Its height fuse bursts the shell above the ground and scatters fragments downward.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Airburst</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>5.8</Mass>
+      <Bulk>11.5</Bulk>
+    </statBases>
+    <ammoClass>GrenadeHETF</ammoClass>
+    <detonateProjectile>RA_Bullet_75mmFieldShell_HE</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base75mmFieldShellProjectile">
+    <defName>RA_Bullet_75mmFieldShell_HE_HFuzed</defName>
+    <label>75mm field shell (airburst HE)</label>
+    <thingClass>CombatExtended.ProjectileCE_HeightFuse</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Airburst</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Smoke</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <explosionRadius>1</explosionRadius>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <aimHeightOffset>8</aimHeightOffset>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0.012</damage>
+      </shellingProps>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Large>30</Fragment_Large>
+          <Fragment_Small>24</Fragment_Small>
+        </fragments>
+        <fragAngleRange>-90~-48</fragAngleRange>
+      </li>
+    </comps>
+  </ThingDef>
+  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_75mmFieldShell_HE_HFuzed</defName>
+    <label>make 75mm field shell (airburst HE) x5</label>
+    <description>Make five 75mm field shells (airburst HE).</description>
+    <jobString>Making 75mm field shells (airburst HE).</jobString>
+    <skillRequirements>
+      <Crafting>5</Crafting>
+    </skillRequirements>
+    <workAmount>12700</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>68</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_75mmFieldShell_HE_HFuzed>5</RA_Ammo_75mmFieldShell_HE_HFuzed>
+    </products>
+  </RecipeDef>
+  <!-- Incendiary -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_75mmFieldShellCraftableBase">
+    <defName>RA_Ammo_75mmFieldShell_Incendiary</defName>
+    <label>75mm field shell (incendiary)</label>
+    <description>An incendiary round for a 75mm field gun. It scatters burning prometheum where it lands.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>6.1</Mass>
+      <Bulk>12.0</Bulk>
+    </statBases>
+    <ammoClass>GrenadeIncendiary</ammoClass>
+    <detonateProjectile>RA_Bullet_75mmFieldShell_Incendiary</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base75mmFieldShellProjectile">
+    <defName>RA_Bullet_75mmFieldShell_Incendiary</defName>
+    <label>75mm field shell (incendiary)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Incendiary</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>PrometheumFlame</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <explosionRadius>5.8</explosionRadius>
+      <preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.15</preExplosionSpawnChance>
+      <soundExplode>MortarIncendiary_Explode</soundExplode>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_75mmFieldShell_Incendiary</defName>
+    <label>make 75mm field shell (incendiary) x5</label>
+    <description>Make five 75mm field shells (incendiary).</description>
+    <jobString>Making 75mm field shells (incendiary).</jobString>
+    <workAmount>9800</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>72</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_75mmFieldShell_Incendiary>5</RA_Ammo_75mmFieldShell_Incendiary>
+    </products>
+  </RecipeDef>
+  <!-- EMP -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_75mmFieldShellCraftableBase">
+    <defName>RA_Ammo_75mmFieldShell_EMP</defName>
+    <label>75mm field shell (EMP)</label>
+    <description>An electromagnetic pulse round for a 75mm field gun. Its pulse disrupts mechanoids and electronic devices caught in the blast.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/EMP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>5.8</Mass>
+      <Bulk>11.5</Bulk>
+    </statBases>
+    <ammoClass>GrenadeEMP</ammoClass>
+    <detonateProjectile>RA_Bullet_75mmFieldShell_EMP</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base75mmFieldShellProjectile">
+    <defName>RA_Bullet_75mmFieldShell_EMP</defName>
+    <label>75mm field shell (EMP)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/EMP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>EMP</damageDef>
+      <damageAmountBase>130</damageAmountBase>
+      <explosionRadius>5.0</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_75mmFieldShell_EMP</defName>
+    <label>make 75mm field shell (EMP) x5</label>
+    <description>Make five 75mm field shells (EMP).</description>
+    <jobString>Making 75mm field shells (EMP).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+    <workAmount>14200</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>68</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>12</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_75mmFieldShell_EMP>5</RA_Ammo_75mmFieldShell_EMP>
+    </products>
+  </RecipeDef>
+  <!-- Firefoam -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_75mmFieldShellCraftableBase">
+    <defName>RA_Ammo_75mmFieldShell_Firefoam</defName>
+    <label>75mm field shell (firefoam)</label>
+    <description>A firefighting round for a 75mm field gun. It blankets the impact area in firefoam.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Firefoam</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>4.8</Mass>
+      <Bulk>11.5</Bulk>
+      <MarketValue>44</MarketValue>
+    </statBases>
+    <ammoClass>FoamFuel</ammoClass>
+    <detonateProjectile>RA_Bullet_75mmFieldShell_Firefoam</detonateProjectile>
+    <spawnAsSiegeAmmo>false</spawnAsSiegeAmmo>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base75mmFieldShellProjectile">
+    <defName>RA_Bullet_75mmFieldShell_Firefoam</defName>
+    <label>75mm field shell (firefoam)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Firefoam</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Extinguish</damageDef>
+      <suppressionFactor>0.0</suppressionFactor>
+      <dangerFactor>0.0</dangerFactor>
+      <explosionRadius>4.6</explosionRadius>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>Explosion_EMP</soundExplode>
+      <postExplosionSpawnThingDef>Filth_FireFoam</postExplosionSpawnThingDef>
+      <postExplosionSpawnChance>1</postExplosionSpawnChance>
+      <postExplosionSpawnThingCount>3</postExplosionSpawnThingCount>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <explosionEffect>ExtinguisherExplosion</explosionEffect>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_75mmFieldShell_Firefoam</defName>
+    <label>make 75mm field shell (firefoam) x5</label>
+    <description>Make five 75mm field shells (firefoam).</description>
+    <jobString>Making 75mm field shells (firefoam).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>Firefoam</li>
+    </researchPrerequisites>
+    <workAmount>9400</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>56</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>MeatRaw</li>
+          </categories>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+      <categories>
+        <li>MeatRaw</li>
+      </categories>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_75mmFieldShell_Firefoam>5</RA_Ammo_75mmFieldShell_Firefoam>
+    </products>
+  </RecipeDef>
+  <!-- Smoke -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_75mmFieldShellCraftableBase">
+    <defName>RA_Ammo_75mmFieldShell_Smoke</defName>
+    <label>75mm field shell (smoke)</label>
+    <description>A smoke round for a 75mm field gun. It releases a dense cloud that obscures the impact area.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Smoke</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>4.8</Mass>
+      <Bulk>11.5</Bulk>
+    </statBases>
+    <ammoClass>Smoke</ammoClass>
+    <detonateProjectile>RA_Bullet_75mmFieldShell_Smoke</detonateProjectile>
+    <spawnAsSiegeAmmo>false</spawnAsSiegeAmmo>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base75mmFieldShellProjectile">
+    <defName>RA_Bullet_75mmFieldShell_Smoke</defName>
+    <label>75mm field shell (smoke)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Smoke</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Smoke</damageDef>
+      <suppressionFactor>0.0</suppressionFactor>
+      <dangerFactor>0.0</dangerFactor>
+      <explosionRadius>5.5</explosionRadius>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>Explosion_EMP</soundExplode>
+      <postExplosionGasType>BlindSmoke</postExplosionGasType>
+      <preExplosionSpawnChance>1</preExplosionSpawnChance>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <explosionEffect>ExtinguisherExplosion</explosionEffect>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_75mmFieldShell_Smoke</defName>
+    <label>make 75mm field shell (smoke) x5</label>
+    <description>Make five 75mm field shells (smoke).</description>
+    <jobString>Making 75mm field shells (smoke).</jobString>
+    <workAmount>7400</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>56</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_75mmFieldShell_Smoke>5</RA_Ammo_75mmFieldShell_Smoke>
+    </products>
+  </RecipeDef>
+  <!-- Antigrain -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_75mmFieldShellBase">
+    <defName>RA_Ammo_75mmFieldShell_Antigrain</defName>
+    <label>75mm field shell (antigrain)</label>
+    <description>A rare 75mm field shell carrying an antigrain warhead. The blast leaves a crater. A damaged shell can detonate in storage.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Antigrain</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>6.8</Mass>
+      <Bulk>10.5</Bulk>
+      <MarketValue>1500</MarketValue>
+    </statBases>
+    <thingSetMakerTags>
+      <li>RewardStandardCore</li>
+    </thingSetMakerTags>
+    <tradeTags>
+      <li>CE_AutoEnableTrade_Sellable</li>
+    </tradeTags>
+    <ammoClass>Antigrain</ammoClass>
+    <comps>
+      <li Class="CompProperties_Explosive">
+        <explosiveRadius>14.9</explosiveRadius>
+        <damageAmountBase>300</damageAmountBase>
+        <explosiveDamageType>BombSuper</explosiveDamageType>
+        <startWickHitPointsPercent>0.7</startWickHitPointsPercent>
+        <chanceToStartFire>0.22</chanceToStartFire>
+        <damageFalloff>true</damageFalloff>
+        <explosionEffect>GiantExplosion</explosionEffect>
+        <explosionSound>Explosion_GiantBomb</explosionSound>
+        <preExplosionSpawnSingleThingDef>CraterMedium</preExplosionSpawnSingleThingDef>
+        <wickTicks>60~120</wickTicks>
+        <explodeOnKilled>True</explodeOnKilled>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base75mmFieldShellProjectile">
+    <defName>RA_Bullet_75mmFieldShell_Antigrain</defName>
+    <label>75mm field shell (antigrain)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Antigrain</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>BombSuper</damageDef>
+      <damageAmountBase>800</damageAmountBase>
+      <explosionRadius>50</explosionRadius>
+      <explosionChanceToStartFire>0.22</explosionChanceToStartFire>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <explosionEffect>GiantExplosion</explosionEffect>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>Explosion_GiantBomb</soundExplode>
+      <preExplosionSpawnSingleThingDef>CraterMedium</preExplosionSpawnSingleThingDef>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0.85</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <!-- Toxic -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_75mmFieldShellCraftableBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RA_Ammo_75mmFieldShell_Toxic</defName>
+    <label>75mm field shell (toxic)</label>
+    <description>A gas round for a 75mm field gun. It lands intact and continues to release tox gas at the impact site.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Toxic</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>4.8</Mass>
+      <Bulk>11.5</Bulk>
+    </statBases>
+    <ammoClass>Toxic</ammoClass>
+    <detonateProjectile>RA_Bullet_75mmFieldShell_Toxic</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base75mmFieldShellProjectile" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RA_Bullet_75mmFieldShell_Toxic</defName>
+    <label>75mm field shell (toxic)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Toxic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>ToxGas</damageDef>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <explosionRadius>0.1</explosionRadius>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>ToxicShellLanded</soundExplode>
+      <postExplosionSpawnThingDef>Shell_Toxic_Releasing</postExplosionSpawnThingDef>
+      <postExplosionSpawnThingDefWater>Shell_Toxic_Releasing_Water</postExplosionSpawnThingDefWater>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0.12</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <RecipeDef ParentName="ArtilleryAmmoRecipeBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RA_Make_75mmFieldShell_Toxic</defName>
+    <label>make 75mm field shell (toxic) x5</label>
+    <description>Make five 75mm field shells (toxic).</description>
+    <jobString>Making 75mm field shells (toxic).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>ToxGas</li>
+    </researchPrerequisites>
+    <workAmount>7400</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>56</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_75mmFieldShell_Toxic>5</RA_Ammo_75mmFieldShell_Toxic>
+    </products>
+  </RecipeDef>
+  <!-- Deadlife -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_75mmFieldShellBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>RA_Ammo_75mmFieldShell_Deadlife</defName>
+    <label>75mm field shell (deadlife dust)</label>
+    <description>A 75mm field shell that releases deadlife dust on impact. Corpses exposed to the dust can rise as shamblers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Deadlife</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>5.1</Mass>
+      <Bulk>11.5</Bulk>
+    </statBases>
+    <!-- The shaper is assigned by the recipe; do not register this shell at the machining table. -->
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+    </tradeTags>
+    <ammoClass>Deadlife</ammoClass>
+    <detonateProjectile>RA_Bullet_75mmFieldShell_Deadlife</detonateProjectile>
+    <spawnAsSiegeAmmo>false</spawnAsSiegeAmmo>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base75mmFieldShellProjectile" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>RA_Bullet_75mmFieldShell_Deadlife</defName>
+    <label>75mm field shell (deadlife dust)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Deadlife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>DeadlifeDust</damageDef>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <explosionRadius>0.1</explosionRadius>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>ToxicShellLanded</soundExplode>
+      <postExplosionSpawnThingDef>Shell_Deadlife_Releasing</postExplosionSpawnThingDef>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <RecipeDef ParentName="AmmoRecipeBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>RA_Make_75mmFieldShell_Deadlife</defName>
+    <label>make 75mm field shell (deadlife dust) x5</label>
+    <description>Make five 75mm field shells (deadlife dust).</description>
+    <jobString>Making 75mm field shells (deadlife dust).</jobString>
+    <researchPrerequisites>
+      <li>DeadlifeDust</li>
+      <li>Mortars</li>
+    </researchPrerequisites>
+    <recipeUsers Inherit="false">
+      <li>BioferriteShaper</li>
+    </recipeUsers>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+    <workAmount>7400</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>56</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Bioferrite</li>
+          </thingDefs>
+        </filter>
+        <count>25</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Bioferrite</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_75mmFieldShell_Deadlife>5</RA_Ammo_75mmFieldShell_Deadlife>
+    </products>
+  </RecipeDef>
+</Defs>

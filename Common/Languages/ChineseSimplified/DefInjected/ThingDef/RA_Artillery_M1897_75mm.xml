@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Turret_M1897_75mm.label>M1897 式 75mm 野战炮</RA_Turret_M1897_75mm.label>
+  <RA_Turret_M1897_75mm.description>法国经典的 75mm 速射野战炮。液气式反后坐装置让炮管在每发射击后迅速复位。与普通迫击炮相比，它射速更快、射程更远，弹着也更集中。</RA_Turret_M1897_75mm.description>
+  <RA_Gun_M1897_75mm.label>M1897 式 75mm 野战炮</RA_Gun_M1897_75mm.label>
+  <RA_Gun_M1897_75mm.description>一根 75mm 速射野战炮炮管，安装在带有液气式反后坐装置的摇架上。</RA_Gun_M1897_75mm.description>
+  <RA_Bullet_75mmFieldShell_HE_Vanilla.label>75mm 野战炮弹 (高爆弹)</RA_Bullet_75mmFieldShell_HE_Vanilla.label>
+</LanguageData>
