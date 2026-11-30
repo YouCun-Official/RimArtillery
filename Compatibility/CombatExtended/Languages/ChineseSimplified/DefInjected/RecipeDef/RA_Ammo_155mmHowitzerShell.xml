@@ -18,10 +18,22 @@
   <RA_Make_155mmHowitzerShell_Smoke.label>制作 155mm 榴弹 (烟雾弹) x1</RA_Make_155mmHowitzerShell_Smoke.label>
   <RA_Make_155mmHowitzerShell_Smoke.description>制作 1 发 155mm 榴弹 (烟雾弹)。</RA_Make_155mmHowitzerShell_Smoke.description>
   <RA_Make_155mmHowitzerShell_Smoke.jobString>正在制作 155mm 榴弹 (烟雾弹)。</RA_Make_155mmHowitzerShell_Smoke.jobString>
-  <RA_Make_155mmHowitzerShell_Toxic.label>制作 155mm 榴弹 (毒气弹) x1</RA_Make_155mmHowitzerShell_Toxic.label>
-  <RA_Make_155mmHowitzerShell_Toxic.description>制作 1 发 155mm 榴弹 (毒气弹)。</RA_Make_155mmHowitzerShell_Toxic.description>
-  <RA_Make_155mmHowitzerShell_Toxic.jobString>正在制作 155mm 榴弹 (毒气弹)。</RA_Make_155mmHowitzerShell_Toxic.jobString>
-  <RA_Make_155mmHowitzerShell_Deadlife.label>制作 155mm 榴弹 (死灵尘弹) x1</RA_Make_155mmHowitzerShell_Deadlife.label>
-  <RA_Make_155mmHowitzerShell_Deadlife.description>制作 1 发 155mm 榴弹 (死灵尘弹)。</RA_Make_155mmHowitzerShell_Deadlife.description>
-  <RA_Make_155mmHowitzerShell_Deadlife.jobString>正在制作 155mm 榴弹 (死灵尘弹)。</RA_Make_155mmHowitzerShell_Deadlife.jobString>
+  <MakeRA_Ammo_155mmHowitzerShell_HE.label>制作 155mm 榴弹 (高爆弹) x1</MakeRA_Ammo_155mmHowitzerShell_HE.label>
+  <MakeRA_Ammo_155mmHowitzerShell_HE.description>制作 1 发 155mm 榴弹 (高爆弹)。</MakeRA_Ammo_155mmHowitzerShell_HE.description>
+  <MakeRA_Ammo_155mmHowitzerShell_HE.jobString>正在制作 155mm 榴弹 (高爆弹)。</MakeRA_Ammo_155mmHowitzerShell_HE.jobString>
+  <MakeRA_Ammo_155mmHowitzerShell_HE_HFuzed.label>制作 155mm 榴弹 (空爆弹) x1</MakeRA_Ammo_155mmHowitzerShell_HE_HFuzed.label>
+  <MakeRA_Ammo_155mmHowitzerShell_HE_HFuzed.description>制作 1 发 155mm 榴弹 (空爆弹)。</MakeRA_Ammo_155mmHowitzerShell_HE_HFuzed.description>
+  <MakeRA_Ammo_155mmHowitzerShell_HE_HFuzed.jobString>正在制作 155mm 榴弹 (空爆弹)。</MakeRA_Ammo_155mmHowitzerShell_HE_HFuzed.jobString>
+  <MakeRA_Ammo_155mmHowitzerShell_Incendiary.label>制作 155mm 榴弹 (燃烧弹) x1</MakeRA_Ammo_155mmHowitzerShell_Incendiary.label>
+  <MakeRA_Ammo_155mmHowitzerShell_Incendiary.description>制作 1 发 155mm 榴弹 (燃烧弹)。</MakeRA_Ammo_155mmHowitzerShell_Incendiary.description>
+  <MakeRA_Ammo_155mmHowitzerShell_Incendiary.jobString>正在制作 155mm 榴弹 (燃烧弹)。</MakeRA_Ammo_155mmHowitzerShell_Incendiary.jobString>
+  <MakeRA_Ammo_155mmHowitzerShell_EMP.label>制作 155mm 榴弹 (电磁脉冲弹) x1</MakeRA_Ammo_155mmHowitzerShell_EMP.label>
+  <MakeRA_Ammo_155mmHowitzerShell_EMP.description>制作 1 发 155mm 榴弹 (电磁脉冲弹)。</MakeRA_Ammo_155mmHowitzerShell_EMP.description>
+  <MakeRA_Ammo_155mmHowitzerShell_EMP.jobString>正在制作 155mm 榴弹 (电磁脉冲弹)。</MakeRA_Ammo_155mmHowitzerShell_EMP.jobString>
+  <MakeRA_Ammo_155mmHowitzerShell_Firefoam.label>制作 155mm 榴弹 (灭火泡沫弹) x1</MakeRA_Ammo_155mmHowitzerShell_Firefoam.label>
+  <MakeRA_Ammo_155mmHowitzerShell_Firefoam.description>制作 1 发 155mm 榴弹 (灭火泡沫弹)。</MakeRA_Ammo_155mmHowitzerShell_Firefoam.description>
+  <MakeRA_Ammo_155mmHowitzerShell_Firefoam.jobString>正在制作 155mm 榴弹 (灭火泡沫弹)。</MakeRA_Ammo_155mmHowitzerShell_Firefoam.jobString>
+  <MakeRA_Ammo_155mmHowitzerShell_Smoke.label>制作 155mm 榴弹 (烟雾弹) x1</MakeRA_Ammo_155mmHowitzerShell_Smoke.label>
+  <MakeRA_Ammo_155mmHowitzerShell_Smoke.description>制作 1 发 155mm 榴弹 (烟雾弹)。</MakeRA_Ammo_155mmHowitzerShell_Smoke.description>
+  <MakeRA_Ammo_155mmHowitzerShell_Smoke.jobString>正在制作 155mm 榴弹 (烟雾弹)。</MakeRA_Ammo_155mmHowitzerShell_Smoke.jobString>
 </LanguageData>

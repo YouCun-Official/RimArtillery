@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Make_33InchShell_Deadlife.label>制作 3.3 英寸炮弹 (死灵尘弹) x5</RA_Make_33InchShell_Deadlife.label>
+  <RA_Make_33InchShell_Deadlife.description>制作 5 发 3.3 英寸炮弹 (死灵尘弹)。</RA_Make_33InchShell_Deadlife.description>
+  <RA_Make_33InchShell_Deadlife.jobString>正在制作 3.3 英寸炮弹 (死灵尘弹)。</RA_Make_33InchShell_Deadlife.jobString>
+  <RA_Make_75mmFieldShell_Deadlife.label>制作 75mm 野战炮弹 (死灵尘弹) x5</RA_Make_75mmFieldShell_Deadlife.label>
+  <RA_Make_75mmFieldShell_Deadlife.description>制作 5 发 75mm 野战炮弹 (死灵尘弹)。</RA_Make_75mmFieldShell_Deadlife.description>
+  <RA_Make_75mmFieldShell_Deadlife.jobString>正在制作 75mm 野战炮弹 (死灵尘弹)。</RA_Make_75mmFieldShell_Deadlife.jobString>
+  <MakeRA_Ammo_33InchShell_Deadlife.label>制作 3.3 英寸炮弹 (死灵尘弹) x5</MakeRA_Ammo_33InchShell_Deadlife.label>
+  <MakeRA_Ammo_33InchShell_Deadlife.description>制作 5 发 3.3 英寸炮弹 (死灵尘弹)。</MakeRA_Ammo_33InchShell_Deadlife.description>
+  <MakeRA_Ammo_33InchShell_Deadlife.jobString>正在制作 3.3 英寸炮弹 (死灵尘弹)。</MakeRA_Ammo_33InchShell_Deadlife.jobString>
+  <MakeRA_Ammo_75mmFieldShell_Deadlife.label>制作 75mm 野战炮弹 (死灵尘弹) x5</MakeRA_Ammo_75mmFieldShell_Deadlife.label>
+  <MakeRA_Ammo_75mmFieldShell_Deadlife.description>制作 5 发 75mm 野战炮弹 (死灵尘弹)。</MakeRA_Ammo_75mmFieldShell_Deadlife.description>
+  <MakeRA_Ammo_75mmFieldShell_Deadlife.jobString>正在制作 75mm 野战炮弹 (死灵尘弹)。</MakeRA_Ammo_75mmFieldShell_Deadlife.jobString>
+  <RA_Make_105mmHowitzerShell_Deadlife.label>制作 105mm 榴弹 (死灵尘弹) x5</RA_Make_105mmHowitzerShell_Deadlife.label>
+  <MakeRA_Ammo_105mmHowitzerShell_Deadlife.label>制作 105mm 榴弹 (死灵尘弹) x5</MakeRA_Ammo_105mmHowitzerShell_Deadlife.label>
+  <RA_Make_105mmHowitzerShell_Deadlife.description>制作 5 发 105mm 榴弹 (死灵尘弹)。</RA_Make_105mmHowitzerShell_Deadlife.description>
+  <MakeRA_Ammo_105mmHowitzerShell_Deadlife.description>制作 5 发 105mm 榴弹 (死灵尘弹)。</MakeRA_Ammo_105mmHowitzerShell_Deadlife.description>
+  <RA_Make_105mmHowitzerShell_Deadlife.jobString>正在制作 105mm 榴弹 (死灵尘弹)。</RA_Make_105mmHowitzerShell_Deadlife.jobString>
+  <MakeRA_Ammo_105mmHowitzerShell_Deadlife.jobString>正在制作 105mm 榴弹 (死灵尘弹)。</MakeRA_Ammo_105mmHowitzerShell_Deadlife.jobString>
+  <RA_Make_122mmHowitzerShell_Deadlife.label>制作 122mm 榴弹 (死灵尘弹) x5</RA_Make_122mmHowitzerShell_Deadlife.label>
+  <MakeRA_Ammo_122mmHowitzerShell_Deadlife.label>制作 122mm 榴弹 (死灵尘弹) x5</MakeRA_Ammo_122mmHowitzerShell_Deadlife.label>
+  <RA_Make_122mmHowitzerShell_Deadlife.description>制作 5 发 122mm 榴弹 (死灵尘弹)。</RA_Make_122mmHowitzerShell_Deadlife.description>
+  <MakeRA_Ammo_122mmHowitzerShell_Deadlife.description>制作 5 发 122mm 榴弹 (死灵尘弹)。</MakeRA_Ammo_122mmHowitzerShell_Deadlife.description>
+  <RA_Make_122mmHowitzerShell_Deadlife.jobString>正在制作 122mm 榴弹 (死灵尘弹)。</RA_Make_122mmHowitzerShell_Deadlife.jobString>
+  <MakeRA_Ammo_122mmHowitzerShell_Deadlife.jobString>正在制作 122mm 榴弹 (死灵尘弹)。</MakeRA_Ammo_122mmHowitzerShell_Deadlife.jobString>
+  <RA_Make_152mmHowitzerShell_Deadlife.label>制作 152mm 榴弹 (死灵尘弹) x1</RA_Make_152mmHowitzerShell_Deadlife.label>
+  <MakeRA_Ammo_152mmHowitzerShell_Deadlife.label>制作 152mm 榴弹 (死灵尘弹) x1</MakeRA_Ammo_152mmHowitzerShell_Deadlife.label>
+  <RA_Make_152mmHowitzerShell_Deadlife.description>制作 1 发 152mm 榴弹 (死灵尘弹)。</RA_Make_152mmHowitzerShell_Deadlife.description>
+  <MakeRA_Ammo_152mmHowitzerShell_Deadlife.description>制作 1 发 152mm 榴弹 (死灵尘弹)。</MakeRA_Ammo_152mmHowitzerShell_Deadlife.description>
+  <RA_Make_152mmHowitzerShell_Deadlife.jobString>正在制作 152mm 榴弹 (死灵尘弹)。</RA_Make_152mmHowitzerShell_Deadlife.jobString>
+  <MakeRA_Ammo_152mmHowitzerShell_Deadlife.jobString>正在制作 152mm 榴弹 (死灵尘弹)。</MakeRA_Ammo_152mmHowitzerShell_Deadlife.jobString>
+  <RA_Make_155mmHowitzerShell_Deadlife.label>制作 155mm 榴弹 (死灵尘弹) x1</RA_Make_155mmHowitzerShell_Deadlife.label>
+  <MakeRA_Ammo_155mmHowitzerShell_Deadlife.label>制作 155mm 榴弹 (死灵尘弹) x1</MakeRA_Ammo_155mmHowitzerShell_Deadlife.label>
+  <RA_Make_155mmHowitzerShell_Deadlife.description>制作 1 发 155mm 榴弹 (死灵尘弹)。</RA_Make_155mmHowitzerShell_Deadlife.description>
+  <MakeRA_Ammo_155mmHowitzerShell_Deadlife.description>制作 1 发 155mm 榴弹 (死灵尘弹)。</MakeRA_Ammo_155mmHowitzerShell_Deadlife.description>
+  <RA_Make_155mmHowitzerShell_Deadlife.jobString>正在制作 155mm 榴弹 (死灵尘弹)。</RA_Make_155mmHowitzerShell_Deadlife.jobString>
+  <MakeRA_Ammo_155mmHowitzerShell_Deadlife.jobString>正在制作 155mm 榴弹 (死灵尘弹)。</MakeRA_Ammo_155mmHowitzerShell_Deadlife.jobString>
+  <RA_Make_25PdrShell_Deadlife.label>制作 3.45 英寸 (25 磅) 炮弹 (死灵尘弹) x5</RA_Make_25PdrShell_Deadlife.label>
+  <MakeRA_Ammo_25PdrShell_Deadlife.label>制作 3.45 英寸 (25 磅) 炮弹 (死灵尘弹) x5</MakeRA_Ammo_25PdrShell_Deadlife.label>
+  <RA_Make_25PdrShell_Deadlife.description>制作 5 发 3.45 英寸 (25 磅) 炮弹 (死灵尘弹)。</RA_Make_25PdrShell_Deadlife.description>
+  <MakeRA_Ammo_25PdrShell_Deadlife.description>制作 5 发 3.45 英寸 (25 磅) 炮弹 (死灵尘弹)。</MakeRA_Ammo_25PdrShell_Deadlife.description>
+  <RA_Make_25PdrShell_Deadlife.jobString>正在制作 3.45 英寸 (25 磅) 炮弹 (死灵尘弹)。</RA_Make_25PdrShell_Deadlife.jobString>
+  <MakeRA_Ammo_25PdrShell_Deadlife.jobString>正在制作 3.45 英寸 (25 磅) 炮弹 (死灵尘弹)。</MakeRA_Ammo_25PdrShell_Deadlife.jobString>
+  <RA_Make_70mmBattalionShell_Deadlife.label>制作 70mm 步兵炮弹 (死灵尘弹) x5</RA_Make_70mmBattalionShell_Deadlife.label>
+  <MakeRA_Ammo_70mmBattalionShell_Deadlife.label>制作 70mm 步兵炮弹 (死灵尘弹) x5</MakeRA_Ammo_70mmBattalionShell_Deadlife.label>
+  <RA_Make_70mmBattalionShell_Deadlife.description>制作 5 发 70mm 步兵炮弹 (死灵尘弹)。</RA_Make_70mmBattalionShell_Deadlife.description>
+  <MakeRA_Ammo_70mmBattalionShell_Deadlife.description>制作 5 发 70mm 步兵炮弹 (死灵尘弹)。</MakeRA_Ammo_70mmBattalionShell_Deadlife.description>
+  <RA_Make_70mmBattalionShell_Deadlife.jobString>正在制作 70mm 步兵炮弹 (死灵尘弹)。</RA_Make_70mmBattalionShell_Deadlife.jobString>
+  <MakeRA_Ammo_70mmBattalionShell_Deadlife.jobString>正在制作 70mm 步兵炮弹 (死灵尘弹)。</MakeRA_Ammo_70mmBattalionShell_Deadlife.jobString>
+  <RA_Make_75mmInfantryShell_Deadlife.label>制作 75mm 步兵炮弹 (死灵尘弹) x5</RA_Make_75mmInfantryShell_Deadlife.label>
+  <MakeRA_Ammo_75mmInfantryShell_Deadlife.label>制作 75mm 步兵炮弹 (死灵尘弹) x5</MakeRA_Ammo_75mmInfantryShell_Deadlife.label>
+  <RA_Make_75mmInfantryShell_Deadlife.description>制作 5 发 75mm 步兵炮弹 (死灵尘弹)。</RA_Make_75mmInfantryShell_Deadlife.description>
+  <MakeRA_Ammo_75mmInfantryShell_Deadlife.description>制作 5 发 75mm 步兵炮弹 (死灵尘弹)。</MakeRA_Ammo_75mmInfantryShell_Deadlife.description>
+  <RA_Make_75mmInfantryShell_Deadlife.jobString>正在制作 75mm 步兵炮弹 (死灵尘弹)。</RA_Make_75mmInfantryShell_Deadlife.jobString>
+  <MakeRA_Ammo_75mmInfantryShell_Deadlife.jobString>正在制作 75mm 步兵炮弹 (死灵尘弹)。</MakeRA_Ammo_75mmInfantryShell_Deadlife.jobString>
+</LanguageData>

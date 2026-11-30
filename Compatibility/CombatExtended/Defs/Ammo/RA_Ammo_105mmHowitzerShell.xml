@@ -63,6 +63,7 @@
       </shellingProps>
     </projectile>
   </ThingDef>
+  <!-- Existing bills keep their RA_Make_ recipe. CE exposes its Make + ammo-def-name child at the bench. -->
   <!-- HE -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_105mmHowitzerShellCraftableBase">
     <defName>RA_Ammo_105mmHowitzerShell_HE</defName>
@@ -105,7 +106,7 @@
       </li>
     </comps>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_105mmHowitzerShell_HE" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_105mmHowitzerShell_HE</defName>
     <label>make 105mm howitzer shell (HE) x5</label>
     <description>Make five 105mm howitzer shells (HE).</description>
@@ -147,6 +148,9 @@
     <products>
       <RA_Ammo_105mmHowitzerShell_HE>5</RA_Ammo_105mmHowitzerShell_HE>
     </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_105mmHowitzerShell_HE">
+    <defName>MakeRA_Ammo_105mmHowitzerShell_HE</defName>
   </RecipeDef>
   <!-- Airburst -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_105mmHowitzerShellCraftableBase">
@@ -195,7 +199,7 @@
       </li>
     </comps>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_105mmHowitzerShell_HE_HFuzed" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_105mmHowitzerShell_HE_HFuzed</defName>
     <label>make 105mm howitzer shell (airburst HE) x5</label>
     <description>Make five 105mm howitzer shells (airburst HE).</description>
@@ -241,6 +245,9 @@
       <RA_Ammo_105mmHowitzerShell_HE_HFuzed>5</RA_Ammo_105mmHowitzerShell_HE_HFuzed>
     </products>
   </RecipeDef>
+  <RecipeDef ParentName="RA_Make_105mmHowitzerShell_HE_HFuzed">
+    <defName>MakeRA_Ammo_105mmHowitzerShell_HE_HFuzed</defName>
+  </RecipeDef>
   <!-- Incendiary -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_105mmHowitzerShellCraftableBase">
     <defName>RA_Ammo_105mmHowitzerShell_Incendiary</defName>
@@ -275,7 +282,7 @@
       <flyOverhead>true</flyOverhead>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_105mmHowitzerShell_Incendiary" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_105mmHowitzerShell_Incendiary</defName>
     <label>make 105mm howitzer shell (incendiary) x5</label>
     <description>Make five 105mm howitzer shells (incendiary).</description>
@@ -318,6 +325,9 @@
       <RA_Ammo_105mmHowitzerShell_Incendiary>5</RA_Ammo_105mmHowitzerShell_Incendiary>
     </products>
   </RecipeDef>
+  <RecipeDef ParentName="RA_Make_105mmHowitzerShell_Incendiary">
+    <defName>MakeRA_Ammo_105mmHowitzerShell_Incendiary</defName>
+  </RecipeDef>
   <!-- EMP -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_105mmHowitzerShellCraftableBase">
     <defName>RA_Ammo_105mmHowitzerShell_EMP</defName>
@@ -351,7 +361,7 @@
       </shellingProps>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_105mmHowitzerShell_EMP" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_105mmHowitzerShell_EMP</defName>
     <label>make 105mm howitzer shell (EMP) x5</label>
     <description>Make five 105mm howitzer shells (EMP).</description>
@@ -389,6 +399,9 @@
     <products>
       <RA_Ammo_105mmHowitzerShell_EMP>5</RA_Ammo_105mmHowitzerShell_EMP>
     </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_105mmHowitzerShell_EMP">
+    <defName>MakeRA_Ammo_105mmHowitzerShell_EMP</defName>
   </RecipeDef>
   <!-- Firefoam -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_105mmHowitzerShellCraftableBase">
@@ -435,7 +448,7 @@
       </shellingProps>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_105mmHowitzerShell_Firefoam" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_105mmHowitzerShell_Firefoam</defName>
     <label>make 105mm howitzer shell (firefoam) x5</label>
     <description>Make five 105mm howitzer shells (firefoam).</description>
@@ -485,6 +498,9 @@
       <RA_Ammo_105mmHowitzerShell_Firefoam>5</RA_Ammo_105mmHowitzerShell_Firefoam>
     </products>
   </RecipeDef>
+  <RecipeDef ParentName="RA_Make_105mmHowitzerShell_Firefoam">
+    <defName>MakeRA_Ammo_105mmHowitzerShell_Firefoam</defName>
+  </RecipeDef>
   <!-- Smoke -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_105mmHowitzerShellCraftableBase">
     <defName>RA_Ammo_105mmHowitzerShell_Smoke</defName>
@@ -528,7 +544,7 @@
       </shellingProps>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_105mmHowitzerShell_Smoke" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_105mmHowitzerShell_Smoke</defName>
     <label>make 105mm howitzer shell (smoke) x5</label>
     <description>Make five 105mm howitzer shells (smoke).</description>
@@ -570,6 +586,9 @@
     <products>
       <RA_Ammo_105mmHowitzerShell_Smoke>5</RA_Ammo_105mmHowitzerShell_Smoke>
     </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_105mmHowitzerShell_Smoke">
+    <defName>MakeRA_Ammo_105mmHowitzerShell_Smoke</defName>
   </RecipeDef>
   <!-- Antigrain -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_105mmHowitzerShellBase">
@@ -674,7 +693,7 @@
       </shellingProps>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase" MayRequire="Ludeon.RimWorld.Biotech">
+  <RecipeDef Name="RA_Make_105mmHowitzerShell_Toxic" ParentName="ArtilleryAmmoRecipeBase" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>RA_Make_105mmHowitzerShell_Toxic</defName>
     <label>make 105mm howitzer shell (toxic) x5</label>
     <description>Make five 105mm howitzer shells (toxic).</description>
@@ -722,6 +741,9 @@
       <RA_Ammo_105mmHowitzerShell_Toxic>5</RA_Ammo_105mmHowitzerShell_Toxic>
     </products>
   </RecipeDef>
+  <RecipeDef ParentName="RA_Make_105mmHowitzerShell_Toxic" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MakeRA_Ammo_105mmHowitzerShell_Toxic</defName>
+  </RecipeDef>
   <!-- Deadlife -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_105mmHowitzerShellBase" MayRequire="Ludeon.RimWorld.Anomaly">
     <defName>RA_Ammo_105mmHowitzerShell_Deadlife</defName>
@@ -766,7 +788,7 @@
       </shellingProps>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="AmmoRecipeBase" MayRequire="Ludeon.RimWorld.Anomaly">
+  <RecipeDef Name="RA_Make_105mmHowitzerShell_Deadlife" ParentName="AmmoRecipeBase" MayRequire="Ludeon.RimWorld.Anomaly">
     <defName>RA_Make_105mmHowitzerShell_Deadlife</defName>
     <label>make 105mm howitzer shell (deadlife dust) x5</label>
     <description>Make five 105mm howitzer shells (deadlife dust).</description>
@@ -775,9 +797,6 @@
       <li>DeadlifeDust</li>
       <li>Mortars</li>
     </researchPrerequisites>
-    <recipeUsers Inherit="false">
-      <li>BioferriteShaper</li>
-    </recipeUsers>
     <skillRequirements>
       <Crafting>4</Crafting>
     </skillRequirements>
@@ -818,5 +837,11 @@
     <products>
       <RA_Ammo_105mmHowitzerShell_Deadlife>5</RA_Ammo_105mmHowitzerShell_Deadlife>
     </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_105mmHowitzerShell_Deadlife" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MakeRA_Ammo_105mmHowitzerShell_Deadlife</defName>
+    <recipeUsers Inherit="false">
+      <li>BioferriteShaper</li>
+    </recipeUsers>
   </RecipeDef>
 </Defs>

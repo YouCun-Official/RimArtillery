@@ -57,6 +57,7 @@
       <gravityFactor>5</gravityFactor>
     </projectile>
   </ThingDef>
+  <!-- Existing bills keep their RA_Make_ recipe. CE exposes its Make + ammo-def-name child at the bench. -->
   <!-- HE -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_70mmBattalionShellCraftableBase">
     <defName>RA_Ammo_70mmBattalionShell_HE</defName>
@@ -99,7 +100,7 @@
       </li>
     </comps>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_70mmBattalionShell_HE" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_70mmBattalionShell_HE</defName>
     <label>make 70mm battalion gun shell (HE) x5</label>
     <description>Make five 70mm battalion gun shells (HE).</description>
@@ -147,6 +148,9 @@
       <RA_Ammo_70mmBattalionShell_HE>5</RA_Ammo_70mmBattalionShell_HE>
     </products>
   </RecipeDef>
+  <RecipeDef ParentName="RA_Make_70mmBattalionShell_HE">
+    <defName>MakeRA_Ammo_70mmBattalionShell_HE</defName>
+  </RecipeDef>
   <!-- Airburst -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_70mmBattalionShellCraftableBase">
     <defName>RA_Ammo_70mmBattalionShell_HE_HFuzed</defName>
@@ -191,7 +195,7 @@
       </li>
     </comps>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_70mmBattalionShell_HE_HFuzed" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_70mmBattalionShell_HE_HFuzed</defName>
     <label>make 70mm battalion gun shell (airburst HE) x5</label>
     <description>Make five 70mm battalion gun shells (airburst HE).</description>
@@ -242,6 +246,9 @@
       <RA_Ammo_70mmBattalionShell_HE_HFuzed>5</RA_Ammo_70mmBattalionShell_HE_HFuzed>
     </products>
   </RecipeDef>
+  <RecipeDef ParentName="RA_Make_70mmBattalionShell_HE_HFuzed">
+    <defName>MakeRA_Ammo_70mmBattalionShell_HE_HFuzed</defName>
+  </RecipeDef>
   <!-- Incendiary -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_70mmBattalionShellCraftableBase">
     <defName>RA_Ammo_70mmBattalionShell_Incendiary</defName>
@@ -276,7 +283,7 @@
       <flyOverhead>true</flyOverhead>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_70mmBattalionShell_Incendiary" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_70mmBattalionShell_Incendiary</defName>
     <label>make 70mm battalion gun shell (incendiary) x5</label>
     <description>Make five 70mm battalion gun shells (incendiary).</description>
@@ -324,6 +331,9 @@
       <RA_Ammo_70mmBattalionShell_Incendiary>5</RA_Ammo_70mmBattalionShell_Incendiary>
     </products>
   </RecipeDef>
+  <RecipeDef ParentName="RA_Make_70mmBattalionShell_Incendiary">
+    <defName>MakeRA_Ammo_70mmBattalionShell_Incendiary</defName>
+  </RecipeDef>
   <!-- EMP -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_70mmBattalionShellCraftableBase">
     <defName>RA_Ammo_70mmBattalionShell_EMP</defName>
@@ -354,7 +364,7 @@
       <flyOverhead>true</flyOverhead>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_70mmBattalionShell_EMP" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_70mmBattalionShell_EMP</defName>
     <label>make 70mm battalion gun shell (EMP) x5</label>
     <description>Make five 70mm battalion gun shells (EMP).</description>
@@ -393,6 +403,9 @@
     <products>
       <RA_Ammo_70mmBattalionShell_EMP>5</RA_Ammo_70mmBattalionShell_EMP>
     </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_70mmBattalionShell_EMP">
+    <defName>MakeRA_Ammo_70mmBattalionShell_EMP</defName>
   </RecipeDef>
   <!-- Firefoam -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_70mmBattalionShellCraftableBase">
@@ -436,7 +449,7 @@
       <flyOverhead>true</flyOverhead>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_70mmBattalionShell_Firefoam" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_70mmBattalionShell_Firefoam</defName>
     <label>make 70mm battalion gun shell (firefoam) x5</label>
     <description>Make five 70mm battalion gun shells (firefoam).</description>
@@ -487,6 +500,9 @@
       <RA_Ammo_70mmBattalionShell_Firefoam>5</RA_Ammo_70mmBattalionShell_Firefoam>
     </products>
   </RecipeDef>
+  <RecipeDef ParentName="RA_Make_70mmBattalionShell_Firefoam">
+    <defName>MakeRA_Ammo_70mmBattalionShell_Firefoam</defName>
+  </RecipeDef>
   <!-- Smoke -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_70mmBattalionShellCraftableBase">
     <defName>RA_Ammo_70mmBattalionShell_Smoke</defName>
@@ -527,7 +543,7 @@
       <flyOverhead>true</flyOverhead>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase">
+  <RecipeDef Name="RA_Make_70mmBattalionShell_Smoke" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_70mmBattalionShell_Smoke</defName>
     <label>make 70mm battalion gun shell (smoke) x5</label>
     <description>Make five 70mm battalion gun shells (smoke).</description>
@@ -574,6 +590,9 @@
     <products>
       <RA_Ammo_70mmBattalionShell_Smoke>5</RA_Ammo_70mmBattalionShell_Smoke>
     </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_70mmBattalionShell_Smoke">
+    <defName>MakeRA_Ammo_70mmBattalionShell_Smoke</defName>
   </RecipeDef>
   <!-- Antigrain -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_70mmBattalionShellBase">
@@ -672,7 +691,7 @@
       <flyOverhead>true</flyOverhead>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="ArtilleryAmmoRecipeBase" MayRequire="Ludeon.RimWorld.Biotech">
+  <RecipeDef Name="RA_Make_70mmBattalionShell_Toxic" ParentName="ArtilleryAmmoRecipeBase" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>RA_Make_70mmBattalionShell_Toxic</defName>
     <label>make 70mm battalion gun shell (toxic) x5</label>
     <description>Make five 70mm battalion gun shells (toxic).</description>
@@ -721,6 +740,9 @@
       <RA_Ammo_70mmBattalionShell_Toxic>5</RA_Ammo_70mmBattalionShell_Toxic>
     </products>
   </RecipeDef>
+  <RecipeDef ParentName="RA_Make_70mmBattalionShell_Toxic" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MakeRA_Ammo_70mmBattalionShell_Toxic</defName>
+  </RecipeDef>
   <!-- Deadlife -->
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_70mmBattalionShellBase" MayRequire="Ludeon.RimWorld.Anomaly">
     <defName>RA_Ammo_70mmBattalionShell_Deadlife</defName>
@@ -762,7 +784,7 @@
       <flyOverhead>true</flyOverhead>
     </projectile>
   </ThingDef>
-  <RecipeDef ParentName="AmmoRecipeBase" MayRequire="Ludeon.RimWorld.Anomaly">
+  <RecipeDef Name="RA_Make_70mmBattalionShell_Deadlife" ParentName="AmmoRecipeBase" MayRequire="Ludeon.RimWorld.Anomaly">
     <defName>RA_Make_70mmBattalionShell_Deadlife</defName>
     <label>make 70mm battalion gun shell (deadlife dust) x5</label>
     <description>Make five 70mm battalion gun shells (deadlife dust).</description>
@@ -772,9 +794,6 @@
       <li>Mortars</li>
       <li>GasOperation</li>
     </researchPrerequisites>
-    <recipeUsers Inherit="false">
-      <li>BioferriteShaper</li>
-    </recipeUsers>
     <skillRequirements>
       <Crafting>4</Crafting>
     </skillRequirements>
@@ -815,5 +834,11 @@
     <products>
       <RA_Ammo_70mmBattalionShell_Deadlife>5</RA_Ammo_70mmBattalionShell_Deadlife>
     </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_70mmBattalionShell_Deadlife" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MakeRA_Ammo_70mmBattalionShell_Deadlife</defName>
+    <recipeUsers Inherit="false">
+      <li>BioferriteShaper</li>
+    </recipeUsers>
   </RecipeDef>
 </Defs>

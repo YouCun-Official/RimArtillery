@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
+  <!-- CE's shared antigrain round is a reward. It has no recipe, but some CE
+       versions let it inherit the ordinary shells' auto-crafting and trade tags. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[not(RecipeDef[defName="MakeAmmo_ArtilleryShell_Anti"]) and ThingDef[@Name="HeavyMortarShellBase"]/tradeTags/li="CE_AutoEnableCrafting_TableMachining"]/ThingDef[@ParentName="HeavyMortarShellBase" and defName="Ammo_ArtilleryShell_Anti"]/tradeTags[not(@Inherit) and count(li)=1 and li="CE_AutoEnableTrade_Sellable"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Ammo_ArtilleryShell_Anti"]/tradeTags</xpath>
+      <value>
+        <tradeTags Inherit="False">
+          <li>CE_AmmoInjector</li>
+          <li>CE_HeavyAmmo</li>
+          <li>CE_AutoEnableTrade_Sellable</li>
+        </tradeTags>
+      </value>
+    </match>
+  </Operation>
   <!-- Shared artillery building -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[@Name="RA_BaseArtilleryBuilding"]/thingClass</xpath>
@@ -96,6 +111,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>92</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -399,6 +415,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>94</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -714,6 +731,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>92</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -815,6 +833,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>93</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -916,6 +935,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>94</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -1017,6 +1037,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>92</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -1118,6 +1139,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>102</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -1224,6 +1246,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>92</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -1325,6 +1348,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>100</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -1426,6 +1450,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>109</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -1527,6 +1552,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>108</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -1628,6 +1654,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>122</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -1734,6 +1761,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>116</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">
@@ -1840,6 +1868,7 @@
           <li>50</li>
           <li>70</li>
           <li>90</li>
+          <li>116</li>
         </chargeSpeeds>
       </li>
       <li Class="CombatExtended.CompProperties_AmmoUser">

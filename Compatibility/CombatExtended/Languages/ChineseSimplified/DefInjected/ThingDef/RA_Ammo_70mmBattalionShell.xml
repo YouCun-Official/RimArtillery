@@ -21,10 +21,4 @@
   <RA_Ammo_70mmBattalionShell_Antigrain.label>70mm 步兵炮弹 (反粒子弹头)</RA_Ammo_70mmBattalionShell_Antigrain.label>
   <RA_Ammo_70mmBattalionShell_Antigrain.description>这种罕见的 70mm 步兵炮弹装有反粒子弹头，爆炸后会留下弹坑。库存中的炮弹若受损，也可能引爆。</RA_Ammo_70mmBattalionShell_Antigrain.description>
   <RA_Bullet_70mmBattalionShell_Antigrain.label>70mm 步兵炮弹 (反粒子弹头)</RA_Bullet_70mmBattalionShell_Antigrain.label>
-  <RA_Ammo_70mmBattalionShell_Toxic.label>70mm 步兵炮弹 (毒气弹)</RA_Ammo_70mmBattalionShell_Toxic.label>
-  <RA_Ammo_70mmBattalionShell_Toxic.description>供 70mm 步兵炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_70mmBattalionShell_Toxic.description>
-  <RA_Bullet_70mmBattalionShell_Toxic.label>70mm 步兵炮弹 (毒气弹)</RA_Bullet_70mmBattalionShell_Toxic.label>
-  <RA_Ammo_70mmBattalionShell_Deadlife.label>70mm 步兵炮弹 (死灵尘弹)</RA_Ammo_70mmBattalionShell_Deadlife.label>
-  <RA_Ammo_70mmBattalionShell_Deadlife.description>这种 70mm 步兵炮弹落地后会释放死灵尘，接触尘雾的尸体可能化作蹒跚怪。</RA_Ammo_70mmBattalionShell_Deadlife.description>
-  <RA_Bullet_70mmBattalionShell_Deadlife.label>70mm 步兵炮弹 (死灵尘弹)</RA_Bullet_70mmBattalionShell_Deadlife.label>
 </LanguageData>

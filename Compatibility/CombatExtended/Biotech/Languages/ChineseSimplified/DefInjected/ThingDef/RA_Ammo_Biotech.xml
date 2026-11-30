@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Ammo_33InchShell_Toxic.label>3.3 英寸炮弹 (毒气弹)</RA_Ammo_33InchShell_Toxic.label>
+  <RA_Ammo_33InchShell_Toxic.description>供 3.3 英寸野战炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_33InchShell_Toxic.description>
+  <RA_Bullet_33InchShell_Toxic.label>3.3 英寸炮弹 (毒气弹)</RA_Bullet_33InchShell_Toxic.label>
+  <RA_Ammo_75mmFieldShell_Toxic.label>75mm 野战炮弹 (毒气弹)</RA_Ammo_75mmFieldShell_Toxic.label>
+  <RA_Ammo_75mmFieldShell_Toxic.description>供 75mm 野战炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_75mmFieldShell_Toxic.description>
+  <RA_Bullet_75mmFieldShell_Toxic.label>75mm 野战炮弹 (毒气弹)</RA_Bullet_75mmFieldShell_Toxic.label>
+  <RA_Ammo_105mmHowitzerShell_Toxic.label>105mm 榴弹 (毒气弹)</RA_Ammo_105mmHowitzerShell_Toxic.label>
+  <RA_Ammo_105mmHowitzerShell_Toxic.description>供 105mm 轻型野战榴弹炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_105mmHowitzerShell_Toxic.description>
+  <RA_Bullet_105mmHowitzerShell_Toxic.label>105mm 榴弹 (毒气弹)</RA_Bullet_105mmHowitzerShell_Toxic.label>
+  <RA_Ammo_122mmHowitzerShell_Toxic.label>122mm 榴弹 (毒气弹)</RA_Ammo_122mmHowitzerShell_Toxic.label>
+  <RA_Ammo_122mmHowitzerShell_Toxic.description>供 122mm 师属榴弹炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_122mmHowitzerShell_Toxic.description>
+  <RA_Bullet_122mmHowitzerShell_Toxic.label>122mm 榴弹 (毒气弹)</RA_Bullet_122mmHowitzerShell_Toxic.label>
+  <RA_Ammo_152mmHowitzerShell_Toxic.label>152mm 榴弹 (毒气弹)</RA_Ammo_152mmHowitzerShell_Toxic.label>
+  <RA_Ammo_152mmHowitzerShell_Toxic.description>供对应火炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_152mmHowitzerShell_Toxic.description>
+  <RA_Bullet_152mmHowitzerShell_Toxic.label>152mm 榴弹 (毒气弹)</RA_Bullet_152mmHowitzerShell_Toxic.label>
+  <RA_Ammo_155mmHowitzerShell_Toxic.label>155mm 榴弹 (毒气弹)</RA_Ammo_155mmHowitzerShell_Toxic.label>
+  <RA_Ammo_155mmHowitzerShell_Toxic.description>供 155mm 榴弹炮使用的重型毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_155mmHowitzerShell_Toxic.description>
+  <RA_Bullet_155mmHowitzerShell_Toxic.label>155mm 榴弹 (毒气弹)</RA_Bullet_155mmHowitzerShell_Toxic.label>
+  <RA_Ammo_25PdrShell_Toxic.label>3.45 英寸 (25 磅) 炮弹 (毒气弹)</RA_Ammo_25PdrShell_Toxic.label>
+  <RA_Ammo_25PdrShell_Toxic.description>供对应火炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_25PdrShell_Toxic.description>
+  <RA_Bullet_25PdrShell_Toxic.label>3.45 英寸 (25 磅) 炮弹 (毒气弹)</RA_Bullet_25PdrShell_Toxic.label>
+  <RA_Ammo_70mmBattalionShell_Toxic.label>70mm 步兵炮弹 (毒气弹)</RA_Ammo_70mmBattalionShell_Toxic.label>
+  <RA_Ammo_70mmBattalionShell_Toxic.description>供 70mm 步兵炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_70mmBattalionShell_Toxic.description>
+  <RA_Bullet_70mmBattalionShell_Toxic.label>70mm 步兵炮弹 (毒气弹)</RA_Bullet_70mmBattalionShell_Toxic.label>
+  <RA_Ammo_75mmInfantryShell_Toxic.label>75mm 步兵炮弹 (毒气弹)</RA_Ammo_75mmInfantryShell_Toxic.label>
+  <RA_Ammo_75mmInfantryShell_Toxic.description>供轻型 75mm 步兵炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_75mmInfantryShell_Toxic.description>
+  <RA_Bullet_75mmInfantryShell_Toxic.label>75mm 步兵炮弹 (毒气弹)</RA_Bullet_75mmInfantryShell_Toxic.label>
+</LanguageData>

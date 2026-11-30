@@ -68,6 +68,7 @@
   </ThingDef>
   <ThingDef Name="RA_BaseArtilleryBuilding_Heavy" ParentName="RA_BaseArtilleryBuilding" Abstract="True">
     <size>(3,3)</size>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
   </ThingDef>
   <ThingDef Name="RA_BaseArtilleryWeapon" ParentName="BaseArtilleryWeapon" Abstract="True">
     <graphicData>

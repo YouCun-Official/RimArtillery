@@ -16,6 +16,15 @@
       <ComponentIndustrial>12</ComponentIndustrial>
       <ReinforcedBarrel>1</ReinforcedBarrel>
     </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>145</costStuffCount>
+      <costList>
+        <Steel>250</Steel>
+        <Plasteel>20</Plasteel>
+        <ComponentIndustrial>12</ComponentIndustrial>
+      </costList>
+    </costListForDifficulty>
     <statBases>
       <MaxHitPoints>500</MaxHitPoints>
       <WorkToBuild>9500</WorkToBuild>

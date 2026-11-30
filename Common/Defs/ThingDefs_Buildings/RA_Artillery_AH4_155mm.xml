@@ -18,6 +18,16 @@
       <ComponentSpacer>3</ComponentSpacer>
       <ReinforcedBarrel>2</ReinforcedBarrel>
     </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>145</costStuffCount>
+      <costList>
+        <Steel>230</Steel>
+        <Plasteel>80</Plasteel>
+        <ComponentIndustrial>18</ComponentIndustrial>
+        <ComponentSpacer>3</ComponentSpacer>
+      </costList>
+    </costListForDifficulty>
     <statBases>
       <MaxHitPoints>510</MaxHitPoints>
       <WorkToBuild>16500</WorkToBuild>

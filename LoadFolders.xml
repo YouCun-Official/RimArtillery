@@ -2,16 +2,25 @@
 <loadFolders>
   <v1.5>
     <li>Common</li>
-    <li IfModActive="CETeam.CombatExtended">Compatibility/CombatExtended</li>
+    <li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">Compatibility/CombatExtended</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">Compatibility/CombatExtended/Biotech</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">Compatibility/CombatExtended/Anomaly</li>
+    <!-- 1.5 supports one positive condition per folder. With CE disabled, the last
+         folder overrides the four DLC translation files at their same relative paths. -->
+    <li IfModNotActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">Version15NoCE</li>
   </v1.5>
   <v1.6>
     <li>Common</li>
     <li>Version16Plus</li>
     <li IfModActive="CETeam.CombatExtended">Compatibility/CombatExtended</li>
+    <li IfModActiveAll="CETeam.CombatExtended,Ludeon.RimWorld.Biotech">Compatibility/CombatExtended/Biotech</li>
+    <li IfModActiveAll="CETeam.CombatExtended,Ludeon.RimWorld.Anomaly">Compatibility/CombatExtended/Anomaly</li>
   </v1.6>
   <v1.7>
     <li>Common</li>
     <li>Version16Plus</li>
     <li IfModActive="CETeam.CombatExtended">Compatibility/CombatExtended</li>
+    <li IfModActiveAll="CETeam.CombatExtended,Ludeon.RimWorld.Biotech">Compatibility/CombatExtended/Biotech</li>
+    <li IfModActiveAll="CETeam.CombatExtended,Ludeon.RimWorld.Anomaly">Compatibility/CombatExtended/Anomaly</li>
   </v1.7>
 </loadFolders>
