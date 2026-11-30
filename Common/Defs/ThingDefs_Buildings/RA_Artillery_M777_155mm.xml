@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_HeavyPortable">
     <defName>RA_Turret_M777_155mm</defName>
     <label>M777 155mm ultralight howitzer</label>
     <description>A modern 39-caliber 155mm ultralight towed howitzer built extensively from titanium alloys. Despite its heavy caliber, its drastically reduced weight allows it to be uninstalled and airlifted, while digital fire control yields exceptional precision.</description>
-    <minifiedDef>MinifiedThing</minifiedDef>
     <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
     <constructionSkillPrerequisite>9</constructionSkillPrerequisite>
     <stuffCategories>

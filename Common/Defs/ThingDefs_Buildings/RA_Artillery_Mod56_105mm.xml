@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_HeavyPortable">
     <defName>RA_Turret_Mod56_105mm</defName>
     <label>OTO Melara Mod 56 105mm pack howitzer</label>
     <description>A remarkably lightweight Italian 105mm mountain pack howitzer that can be dismantled into portable loads. Uniquely among 105mm artillery, it can be uninstalled, carried by caravans, and deployed on light terrain.</description>
-    <minifiedDef>MinifiedThing</minifiedDef>
     <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
     <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
     <stuffCategories>

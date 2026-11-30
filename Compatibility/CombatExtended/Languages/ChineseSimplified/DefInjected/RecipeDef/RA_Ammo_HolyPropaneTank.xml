@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RA_Make_HolyPropaneTank.label>制作 神圣丙烷罐 x5</RA_Make_HolyPropaneTank.label>
-  <RA_Make_HolyPropaneTank.description>焊接并灌装 5 发供地狱加农炮使用的神圣丙烷罐。</RA_Make_HolyPropaneTank.description>
+  <RA_Make_HolyPropaneTank.description>制作 5 发供地狱加农炮使用的神圣丙烷罐。</RA_Make_HolyPropaneTank.description>
   <RA_Make_HolyPropaneTank.jobString>正在制作神圣丙烷罐。</RA_Make_HolyPropaneTank.jobString>
   <MakeRA_Ammo_HolyPropaneTank.label>制作 神圣丙烷罐 x5</MakeRA_Ammo_HolyPropaneTank.label>
-  <MakeRA_Ammo_HolyPropaneTank.description>焊接并灌装 5 发供地狱加农炮使用的神圣丙烷罐。</MakeRA_Ammo_HolyPropaneTank.description>
+  <MakeRA_Ammo_HolyPropaneTank.description>制作 5 发供地狱加农炮使用的神圣丙烷罐。</MakeRA_Ammo_HolyPropaneTank.description>
   <MakeRA_Ammo_HolyPropaneTank.jobString>正在制作神圣丙烷罐。</MakeRA_Ammo_HolyPropaneTank.jobString>
 </LanguageData>

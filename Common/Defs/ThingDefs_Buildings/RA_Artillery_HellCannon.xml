@@ -3,7 +3,7 @@
   <ThingDef ParentName="RA_BaseArtilleryBuilding_Portable">
     <defName>RA_Turret_HellCannon</defName>
     <label>Hell Cannon</label>
-    <description>An improvised insurgent cannon crudely welded from scrap steel pipe to launch explosive propane gas cylinders. Dirt cheap to build and feed with wide blast coverage, though wildly inaccurate and weak against heavy armor.</description>
+    <description>A cheap, portable emplacement for close-range fire on the local map. Its rounds have a wide blast radius but poor accuracy and low armor penetration.</description>
     <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
     <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
     <stuffCategories>
@@ -31,7 +31,7 @@
   <ThingDef ParentName="RA_BaseArtilleryWeapon">
     <defName>RA_Gun_HellCannon</defName>
     <label>Hell Cannon</label>
-    <description>A welded scrap-steel launch tube built to hurl improvised propane cylinders.</description>
+    <description>The Hell Cannon's short-range weapon. Its rounds can leave fuel filth near the impact.</description>
     <recoilPower>2.8</recoilPower>
     <verbs>
       <li>

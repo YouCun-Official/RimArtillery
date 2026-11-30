@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_HeavyPortable">
     <defName>RA_Turret_AH4_155mm</defName>
     <label>AH4 155mm ultralight howitzer</label>
     <description>A modern Chinese 39-caliber 155mm ultralight howitzer engineered for rapid deployment in high-altitude mountain warfare. Hydro-pneumatic suspension and lightweight alloys allow it to be relocated and emplaced even on light ground with pinpoint accuracy.</description>
-    <minifiedDef>MinifiedThing</minifiedDef>
     <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
     <constructionSkillPrerequisite>9</constructionSkillPrerequisite>
     <stuffCategories>

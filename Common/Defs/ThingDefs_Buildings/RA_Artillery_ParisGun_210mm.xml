@@ -3,7 +3,7 @@
   <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
     <defName>RA_Turret_ParisGun_210mm</defName>
     <label>Paris Gun 210mm super-heavy cannon</label>
-    <description>The legendary German First World War stratosphere cannon. Built to lob 210mm shells over 130 kilometers, this monumental emplacement demands immense resources and slow maintenance between shots, but dominates distant world map targets.</description>
+    <description>The legendary German First World War stratosphere cannon. This monumental emplacement demands immense resources and has a long delay between shots. With Combat Extended, it can bombard distant targets on the world map.</description>
     <size>(4,4)</size>
     <interactionCellOffset>(0,0,-2)</interactionCellOffset>
     <graphicData>

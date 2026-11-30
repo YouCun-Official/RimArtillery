@@ -15,7 +15,7 @@
     <li>Ludeon.RimWorld.Odyssey</li>
     <li>CETeam.CombatExtended</li>
   </loadAfter>
-  <description>RimArtillery brings historic and classic artillery to the rim, starting with the French M1897 75mm field gun. In vanilla, crews can fire without stocking shells or replacing barrels. Enable Combat Extended to load caliber-specific ammunition and use its ballistics system.
+  <description>RimArtillery adds 27 crew-operated artillery pieces, from portable field guns to large fixed emplacements. In vanilla, crews can fire without stocking shells or replacing barrels. Combat Extended adds caliber-specific ammunition, its ballistics system, and world-map targeting for guns that support it.
 
 [AI-assisted]</description>
 </ModMetaData>

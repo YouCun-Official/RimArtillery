@@ -32,9 +32,6 @@
     <fillPercent>0.4</fillPercent>
     <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
     <designationCategory>Security</designationCategory>
-    <thingCategories>
-      <li>BuildingsSecurity</li>
-    </thingCategories>
     <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
     <repairEffect>Repair</repairEffect>
     <filthLeaving>Filth_RubbleBuilding</filthLeaving>
@@ -65,10 +62,19 @@
   <ThingDef Name="RA_BaseArtilleryBuilding_Portable" ParentName="RA_BaseArtilleryBuilding" Abstract="True">
     <size>(2,2)</size>
     <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
   </ThingDef>
   <ThingDef Name="RA_BaseArtilleryBuilding_Heavy" ParentName="RA_BaseArtilleryBuilding" Abstract="True">
     <size>(3,3)</size>
     <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+  </ThingDef>
+  <ThingDef Name="RA_BaseArtilleryBuilding_HeavyPortable" ParentName="RA_BaseArtilleryBuilding_Heavy" Abstract="True">
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
   </ThingDef>
   <ThingDef Name="RA_BaseArtilleryWeapon" ParentName="BaseArtilleryWeapon" Abstract="True">
     <graphicData>

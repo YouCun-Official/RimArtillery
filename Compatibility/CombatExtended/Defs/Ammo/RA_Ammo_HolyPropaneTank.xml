@@ -18,7 +18,7 @@
   <ThingDef Class="CombatExtended.AmmoDef" ParentName="HeavyAmmoBase">
     <defName>RA_Ammo_HolyPropaneTank</defName>
     <label>holy propane tank</label>
-    <description>An improvised explosive propane cylinder fitted with stabilizing fins and a crude impact fuze for the Hell Cannon. Cheap to mass-produce with a wide fiery blast, though poor at penetrating armor.</description>
+    <description>A Hell Cannon round used with caliber-specific ammunition. Its blast covers a wide area, has low armor penetration, and can leave fuel around the impact site.</description>
     <graphicData>
       <texPath>Things/Ammo/Mortar/Incendiary</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>
@@ -80,7 +80,7 @@
   <RecipeDef Name="RA_Make_HolyPropaneTank" ParentName="ArtilleryAmmoRecipeBase">
     <defName>RA_Make_HolyPropaneTank</defName>
     <label>make holy propane tank x5</label>
-    <description>Weld and fill five improvised holy propane tanks for the Hell Cannon.</description>
+    <description>Make five holy propane tanks for the Hell Cannon.</description>
     <jobString>Making holy propane tanks.</jobString>
     <workAmount>1800</workAmount>
     <ingredients>
