@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_KarlGerat_600mm</defName>
+    <label>Karl-Gerat 600mm siege mortar</label>
+    <description>A monstrous 600mm German siege mortar built to pulverize steel-and-concrete fortresses. Smaller and slightly faster to cycle than the Schwerer Gustav, it still represents an awe-inspiring siege wonder.</description>
+    <size>(4,4)</size>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <graphicData>
+      <drawSize>(5.4,5.4)</drawSize>
+    </graphicData>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>560</costStuffCount>
+    <costList>
+      <Steel>1400</Steel>
+      <Plasteel>180</Plasteel>
+      <ComponentIndustrial>34</ComponentIndustrial>
+      <ReinforcedBarrel>5</ReinforcedBarrel>
+    </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>560</costStuffCount>
+      <costList>
+        <Steel>1400</Steel>
+        <Plasteel>180</Plasteel>
+        <ComponentIndustrial>34</ComponentIndustrial>
+      </costList>
+    </costListForDifficulty>    <statBases>
+      <MaxHitPoints>1500</MaxHitPoints>
+      <WorkToBuild>40000</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_KarlGerat_600mm</turretGunDef>
+      <turretBurstWarmupTime>8.0</turretBurstWarmupTime>
+      <turretBurstCooldownTime>80.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_KarlGerat_600mm</defName>
+    <label>Karl-Gerat 600mm siege mortar</label>
+    <description>A massive short-barreled 600mm siege mortar tube built to lob two-ton concrete-piercing shells.</description>
+    <recoilPower>7.0</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_600mmSiegeShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>8.0</warmupTime>
+        <forcedMissRadius>9.0</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>9.0</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>40</minRange>
+        <range>520</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>38</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

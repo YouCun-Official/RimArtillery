@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_B4_203mm</defName>
+    <label>B-4 (M1931) 203mm heavy howitzer</label>
+    <description>Known as Stalin's Sledgehammer, this tracked Soviet 203mm siege howitzer shattered bunkers on the Mannerheim Line and reduced fortified city blocks to rubble during the Battle of Berlin.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>200</costStuffCount>
+    <costList>
+      <Steel>380</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>14</ComponentIndustrial>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>200</costStuffCount>
+      <costList>
+        <Steel>380</Steel>
+        <Plasteel>30</Plasteel>
+        <ComponentIndustrial>14</ComponentIndustrial>
+      </costList>
+    </costListForDifficulty>    <statBases>
+      <MaxHitPoints>650</MaxHitPoints>
+      <WorkToBuild>14500</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_B4_203mm</turretGunDef>
+      <turretBurstWarmupTime>5.5</turretBurstWarmupTime>
+      <turretBurstCooldownTime>46.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_B4_203mm</defName>
+    <label>B-4 (M1931) 203mm heavy howitzer</label>
+    <description>A heavy 203mm Soviet siege howitzer barrel designed to smash reinforced fortifications.</description>
+    <recoilPower>4.8</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_203mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>5.5</warmupTime>
+        <forcedMissRadius>6.4</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>6.4</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>36</minRange>
+        <range>760</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>28</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

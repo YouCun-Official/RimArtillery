@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Make_800mmRailwayShell_HE.label>制作 800mm 铁道巨炮弹 (高爆弹) x1</RA_Make_800mmRailwayShell_HE.label>
+  <RA_Make_800mmRailwayShell_HE.description>制作 1 发 800mm 铁道巨炮弹 (高爆弹)。</RA_Make_800mmRailwayShell_HE.description>
+  <RA_Make_800mmRailwayShell_HE.jobString>正在制作 800mm 铁道巨炮弹 (高爆弹)。</RA_Make_800mmRailwayShell_HE.jobString>
+  <RA_Make_800mmRailwayShell_HE_HFuzed.label>制作 800mm 铁道巨炮弹 (空爆弹) x1</RA_Make_800mmRailwayShell_HE_HFuzed.label>
+  <RA_Make_800mmRailwayShell_HE_HFuzed.description>制作 1 发 800mm 铁道巨炮弹 (空爆弹)。</RA_Make_800mmRailwayShell_HE_HFuzed.description>
+  <RA_Make_800mmRailwayShell_HE_HFuzed.jobString>正在制作 800mm 铁道巨炮弹 (空爆弹)。</RA_Make_800mmRailwayShell_HE_HFuzed.jobString>
+  <RA_Make_800mmRailwayShell_Incendiary.label>制作 800mm 铁道巨炮弹 (燃烧弹) x1</RA_Make_800mmRailwayShell_Incendiary.label>
+  <RA_Make_800mmRailwayShell_Incendiary.description>制作 1 发 800mm 铁道巨炮弹 (燃烧弹)。</RA_Make_800mmRailwayShell_Incendiary.description>
+  <RA_Make_800mmRailwayShell_Incendiary.jobString>正在制作 800mm 铁道巨炮弹 (燃烧弹)。</RA_Make_800mmRailwayShell_Incendiary.jobString>
+  <RA_Make_800mmRailwayShell_EMP.label>制作 800mm 铁道巨炮弹 (电磁脉冲弹) x1</RA_Make_800mmRailwayShell_EMP.label>
+  <RA_Make_800mmRailwayShell_EMP.description>制作 1 发 800mm 铁道巨炮弹 (电磁脉冲弹)。</RA_Make_800mmRailwayShell_EMP.description>
+  <RA_Make_800mmRailwayShell_EMP.jobString>正在制作 800mm 铁道巨炮弹 (电磁脉冲弹)。</RA_Make_800mmRailwayShell_EMP.jobString>
+  <RA_Make_800mmRailwayShell_Firefoam.label>制作 800mm 铁道巨炮弹 (灭火泡沫弹) x1</RA_Make_800mmRailwayShell_Firefoam.label>
+  <RA_Make_800mmRailwayShell_Firefoam.description>制作 1 发 800mm 铁道巨炮弹 (灭火泡沫弹)。</RA_Make_800mmRailwayShell_Firefoam.description>
+  <RA_Make_800mmRailwayShell_Firefoam.jobString>正在制作 800mm 铁道巨炮弹 (灭火泡沫弹)。</RA_Make_800mmRailwayShell_Firefoam.jobString>
+  <RA_Make_800mmRailwayShell_Smoke.label>制作 800mm 铁道巨炮弹 (烟雾弹) x1</RA_Make_800mmRailwayShell_Smoke.label>
+  <RA_Make_800mmRailwayShell_Smoke.description>制作 1 发 800mm 铁道巨炮弹 (烟雾弹)。</RA_Make_800mmRailwayShell_Smoke.description>
+  <RA_Make_800mmRailwayShell_Smoke.jobString>正在制作 800mm 铁道巨炮弹 (烟雾弹)。</RA_Make_800mmRailwayShell_Smoke.jobString>
+  <MakeRA_Ammo_800mmRailwayShell_HE.label>制作 800mm 铁道巨炮弹 (高爆弹) x1</MakeRA_Ammo_800mmRailwayShell_HE.label>
+  <MakeRA_Ammo_800mmRailwayShell_HE.description>制作 1 发 800mm 铁道巨炮弹 (高爆弹)。</MakeRA_Ammo_800mmRailwayShell_HE.description>
+  <MakeRA_Ammo_800mmRailwayShell_HE.jobString>正在制作 800mm 铁道巨炮弹 (高爆弹)。</MakeRA_Ammo_800mmRailwayShell_HE.jobString>
+  <MakeRA_Ammo_800mmRailwayShell_HE_HFuzed.label>制作 800mm 铁道巨炮弹 (空爆弹) x1</MakeRA_Ammo_800mmRailwayShell_HE_HFuzed.label>
+  <MakeRA_Ammo_800mmRailwayShell_HE_HFuzed.description>制作 1 发 800mm 铁道巨炮弹 (空爆弹)。</MakeRA_Ammo_800mmRailwayShell_HE_HFuzed.description>
+  <MakeRA_Ammo_800mmRailwayShell_HE_HFuzed.jobString>正在制作 800mm 铁道巨炮弹 (空爆弹)。</MakeRA_Ammo_800mmRailwayShell_HE_HFuzed.jobString>
+  <MakeRA_Ammo_800mmRailwayShell_Incendiary.label>制作 800mm 铁道巨炮弹 (燃烧弹) x1</MakeRA_Ammo_800mmRailwayShell_Incendiary.label>
+  <MakeRA_Ammo_800mmRailwayShell_Incendiary.description>制作 1 发 800mm 铁道巨炮弹 (燃烧弹)。</MakeRA_Ammo_800mmRailwayShell_Incendiary.description>
+  <MakeRA_Ammo_800mmRailwayShell_Incendiary.jobString>正在制作 800mm 铁道巨炮弹 (燃烧弹)。</MakeRA_Ammo_800mmRailwayShell_Incendiary.jobString>
+  <MakeRA_Ammo_800mmRailwayShell_EMP.label>制作 800mm 铁道巨炮弹 (电磁脉冲弹) x1</MakeRA_Ammo_800mmRailwayShell_EMP.label>
+  <MakeRA_Ammo_800mmRailwayShell_EMP.description>制作 1 发 800mm 铁道巨炮弹 (电磁脉冲弹)。</MakeRA_Ammo_800mmRailwayShell_EMP.description>
+  <MakeRA_Ammo_800mmRailwayShell_EMP.jobString>正在制作 800mm 铁道巨炮弹 (电磁脉冲弹)。</MakeRA_Ammo_800mmRailwayShell_EMP.jobString>
+  <MakeRA_Ammo_800mmRailwayShell_Firefoam.label>制作 800mm 铁道巨炮弹 (灭火泡沫弹) x1</MakeRA_Ammo_800mmRailwayShell_Firefoam.label>
+  <MakeRA_Ammo_800mmRailwayShell_Firefoam.description>制作 1 发 800mm 铁道巨炮弹 (灭火泡沫弹)。</MakeRA_Ammo_800mmRailwayShell_Firefoam.description>
+  <MakeRA_Ammo_800mmRailwayShell_Firefoam.jobString>正在制作 800mm 铁道巨炮弹 (灭火泡沫弹)。</MakeRA_Ammo_800mmRailwayShell_Firefoam.jobString>
+  <MakeRA_Ammo_800mmRailwayShell_Smoke.label>制作 800mm 铁道巨炮弹 (烟雾弹) x1</MakeRA_Ammo_800mmRailwayShell_Smoke.label>
+  <MakeRA_Ammo_800mmRailwayShell_Smoke.description>制作 1 发 800mm 铁道巨炮弹 (烟雾弹)。</MakeRA_Ammo_800mmRailwayShell_Smoke.description>
+  <MakeRA_Ammo_800mmRailwayShell_Smoke.jobString>正在制作 800mm 铁道巨炮弹 (烟雾弹)。</MakeRA_Ammo_800mmRailwayShell_Smoke.jobString>
+</LanguageData>

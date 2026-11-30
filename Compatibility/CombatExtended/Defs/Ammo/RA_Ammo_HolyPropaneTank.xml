@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>RA_AmmoHolyPropaneTanks</defName>
+    <label>holy propane tank</label>
+    <parent>AmmoShells</parent>
+    <iconPath>UI/Icons/ThingCategories/CaliberCannon</iconPath>
+  </ThingCategoryDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>RA_AmmoSet_HolyPropaneTank</defName>
+    <label>holy propane tanks</label>
+    <isMortarAmmoSet>true</isMortarAmmoSet>
+    <similarTo>AmmoSet_ArtilleryShell</similarTo>
+    <ammoTypes>
+      <RA_Ammo_HolyPropaneTank>RA_Bullet_HolyPropaneTank</RA_Ammo_HolyPropaneTank>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="HeavyAmmoBase">
+    <defName>RA_Ammo_HolyPropaneTank</defName>
+    <label>holy propane tank</label>
+    <description>An improvised explosive propane cylinder fitted with stabilizing fins and a crude impact fuze for the Hell Cannon. Cheap to mass-produce with a wide fiery blast, though poor at penetrating armor.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Mass>12.0</Mass>
+      <Bulk>18.0</Bulk>
+    </statBases>
+    <thingCategories>
+      <li>RA_AmmoHolyPropaneTanks</li>
+    </thingCategories>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting_TableMachining</li>
+    </tradeTags>
+    <stackLimit>25</stackLimit>
+    <cookOffFlashScale>26</cookOffFlashScale>
+    <cookOffSound>MortarBomb_Explode</cookOffSound>
+    <isMortarAmmo>true</isMortarAmmo>
+    <ammoClass>GrenadeHE</ammoClass>
+    <detonateProjectile>RA_Bullet_HolyPropaneTank</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>RA_Bullet_HolyPropaneTank</defName>
+    <label>holy propane tank</label>
+    <thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+    <graphicData>
+      <shaderType>TransparentPostLight</shaderType>
+      <texPath>Things/Projectile/Mortar/Incendiary</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>0</speed>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <flyOverhead>true</flyOverhead>
+      <dropsCasings>false</dropsCasings>
+      <gravityFactor>5</gravityFactor>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>95</damageAmountBase>
+      <explosionRadius>4.6</explosionRadius>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <preExplosionSpawnThingDef>Filth_Fuel</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.25</preExplosionSpawnChance>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Small>20</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+  </ThingDef>
+  <!-- Existing bills keep their RA_Make_ recipe. CE exposes its Make + ammo-def-name child at the bench. -->
+  <RecipeDef Name="RA_Make_HolyPropaneTank" ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_HolyPropaneTank</defName>
+    <label>make holy propane tank x5</label>
+    <description>Weld and fill five improvised holy propane tanks for the Hell Cannon.</description>
+    <jobString>Making holy propane tanks.</jobString>
+    <workAmount>1800</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>28</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Chemfuel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_HolyPropaneTank>5</RA_Ammo_HolyPropaneTank>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_HolyPropaneTank">
+    <defName>MakeRA_Ammo_HolyPropaneTank</defName>
+  </RecipeDef>
+</Defs>

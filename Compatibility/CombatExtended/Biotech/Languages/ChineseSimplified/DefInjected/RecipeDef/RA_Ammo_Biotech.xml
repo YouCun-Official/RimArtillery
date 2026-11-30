@@ -54,4 +54,46 @@
   <MakeRA_Ammo_75mmInfantryShell_Toxic.description>制作 5 发 75mm 步兵炮弹 (毒气弹)。</MakeRA_Ammo_75mmInfantryShell_Toxic.description>
   <RA_Make_75mmInfantryShell_Toxic.jobString>正在制作 75mm 步兵炮弹 (毒气弹)。</RA_Make_75mmInfantryShell_Toxic.jobString>
   <MakeRA_Ammo_75mmInfantryShell_Toxic.jobString>正在制作 75mm 步兵炮弹 (毒气弹)。</MakeRA_Ammo_75mmInfantryShell_Toxic.jobString>
+  <RA_Make_210mmParisShell_Toxic.label>制作 210mm 平流层炮弹 (毒气弹) x1</RA_Make_210mmParisShell_Toxic.label>
+  <MakeRA_Ammo_210mmParisShell_Toxic.label>制作 210mm 平流层炮弹 (毒气弹) x1</MakeRA_Ammo_210mmParisShell_Toxic.label>
+  <RA_Make_210mmParisShell_Toxic.description>制作 1 发 210mm 平流层炮弹 (毒气弹)。</RA_Make_210mmParisShell_Toxic.description>
+  <MakeRA_Ammo_210mmParisShell_Toxic.description>制作 1 发 210mm 平流层炮弹 (毒气弹)。</MakeRA_Ammo_210mmParisShell_Toxic.description>
+  <RA_Make_210mmParisShell_Toxic.jobString>正在制作 210mm 平流层炮弹 (毒气弹)。</RA_Make_210mmParisShell_Toxic.jobString>
+  <MakeRA_Ammo_210mmParisShell_Toxic.jobString>正在制作 210mm 平流层炮弹 (毒气弹)。</MakeRA_Ammo_210mmParisShell_Toxic.jobString>
+  <RA_Make_800mmRailwayShell_Toxic.label>制作 800mm 铁道巨炮弹 (毒气弹) x1</RA_Make_800mmRailwayShell_Toxic.label>
+  <MakeRA_Ammo_800mmRailwayShell_Toxic.label>制作 800mm 铁道巨炮弹 (毒气弹) x1</MakeRA_Ammo_800mmRailwayShell_Toxic.label>
+  <RA_Make_800mmRailwayShell_Toxic.description>制作 1 发 800mm 铁道巨炮弹 (毒气弹)。</RA_Make_800mmRailwayShell_Toxic.description>
+  <MakeRA_Ammo_800mmRailwayShell_Toxic.description>制作 1 发 800mm 铁道巨炮弹 (毒气弹)。</MakeRA_Ammo_800mmRailwayShell_Toxic.description>
+  <RA_Make_800mmRailwayShell_Toxic.jobString>正在制作 800mm 铁道巨炮弹 (毒气弹)。</RA_Make_800mmRailwayShell_Toxic.jobString>
+  <MakeRA_Ammo_800mmRailwayShell_Toxic.jobString>正在制作 800mm 铁道巨炮弹 (毒气弹)。</MakeRA_Ammo_800mmRailwayShell_Toxic.jobString>
+  <RA_Make_203mmHowitzerShell_Toxic.label>制作 203mm 重型炮弹 (毒气弹) x1</RA_Make_203mmHowitzerShell_Toxic.label>
+  <MakeRA_Ammo_203mmHowitzerShell_Toxic.label>制作 203mm 重型炮弹 (毒气弹) x1</MakeRA_Ammo_203mmHowitzerShell_Toxic.label>
+  <RA_Make_203mmHowitzerShell_Toxic.description>制作 1 发 203mm 重型炮弹 (毒气弹)。</RA_Make_203mmHowitzerShell_Toxic.description>
+  <MakeRA_Ammo_203mmHowitzerShell_Toxic.description>制作 1 发 203mm 重型炮弹 (毒气弹)。</MakeRA_Ammo_203mmHowitzerShell_Toxic.description>
+  <RA_Make_203mmHowitzerShell_Toxic.jobString>正在制作 203mm 重型炮弹 (毒气弹)。</RA_Make_203mmHowitzerShell_Toxic.jobString>
+  <MakeRA_Ammo_203mmHowitzerShell_Toxic.jobString>正在制作 203mm 重型炮弹 (毒气弹)。</MakeRA_Ammo_203mmHowitzerShell_Toxic.jobString>
+  <RA_Make_320mmSpigotShell_Toxic.label>制作 320mm 臼炮弹 (毒气弹) x1</RA_Make_320mmSpigotShell_Toxic.label>
+  <MakeRA_Ammo_320mmSpigotShell_Toxic.label>制作 320mm 臼炮弹 (毒气弹) x1</MakeRA_Ammo_320mmSpigotShell_Toxic.label>
+  <RA_Make_320mmSpigotShell_Toxic.description>制作 1 发 320mm 臼炮弹 (毒气弹)。</RA_Make_320mmSpigotShell_Toxic.description>
+  <MakeRA_Ammo_320mmSpigotShell_Toxic.description>制作 1 发 320mm 臼炮弹 (毒气弹)。</MakeRA_Ammo_320mmSpigotShell_Toxic.description>
+  <RA_Make_320mmSpigotShell_Toxic.jobString>正在制作 320mm 臼炮弹 (毒气弹)。</RA_Make_320mmSpigotShell_Toxic.jobString>
+  <MakeRA_Ammo_320mmSpigotShell_Toxic.jobString>正在制作 320mm 臼炮弹 (毒气弹)。</MakeRA_Ammo_320mmSpigotShell_Toxic.jobString>
+  <RA_Make_170mmLongRangeShell_Toxic.label>制作 170mm 远程炮弹 (毒气弹) x1</RA_Make_170mmLongRangeShell_Toxic.label>
+  <MakeRA_Ammo_170mmLongRangeShell_Toxic.label>制作 170mm 远程炮弹 (毒气弹) x1</MakeRA_Ammo_170mmLongRangeShell_Toxic.label>
+  <RA_Make_170mmLongRangeShell_Toxic.description>制作 1 发 170mm 远程炮弹 (毒气弹)。</RA_Make_170mmLongRangeShell_Toxic.description>
+  <MakeRA_Ammo_170mmLongRangeShell_Toxic.description>制作 1 发 170mm 远程炮弹 (毒气弹)。</MakeRA_Ammo_170mmLongRangeShell_Toxic.description>
+  <RA_Make_170mmLongRangeShell_Toxic.jobString>正在制作 170mm 远程炮弹 (毒气弹)。</RA_Make_170mmLongRangeShell_Toxic.jobString>
+  <MakeRA_Ammo_170mmLongRangeShell_Toxic.jobString>正在制作 170mm 远程炮弹 (毒气弹)。</MakeRA_Ammo_170mmLongRangeShell_Toxic.jobString>
+  <RA_Make_240mmHeavyMortarShell_Toxic.label>制作 240mm 重型迫击炮弹 (毒气弹) x1</RA_Make_240mmHeavyMortarShell_Toxic.label>
+  <MakeRA_Ammo_240mmHeavyMortarShell_Toxic.label>制作 240mm 重型迫击炮弹 (毒气弹) x1</MakeRA_Ammo_240mmHeavyMortarShell_Toxic.label>
+  <RA_Make_240mmHeavyMortarShell_Toxic.description>制作 1 发 240mm 重型迫击炮弹 (毒气弹)。</RA_Make_240mmHeavyMortarShell_Toxic.description>
+  <MakeRA_Ammo_240mmHeavyMortarShell_Toxic.description>制作 1 发 240mm 重型迫击炮弹 (毒气弹)。</MakeRA_Ammo_240mmHeavyMortarShell_Toxic.description>
+  <RA_Make_240mmHeavyMortarShell_Toxic.jobString>正在制作 240mm 重型迫击炮弹 (毒气弹)。</RA_Make_240mmHeavyMortarShell_Toxic.jobString>
+  <MakeRA_Ammo_240mmHeavyMortarShell_Toxic.jobString>正在制作 240mm 重型迫击炮弹 (毒气弹)。</MakeRA_Ammo_240mmHeavyMortarShell_Toxic.jobString>
+  <RA_Make_600mmSiegeShell_Toxic.label>制作 600mm 攻城臼炮弹 (毒气弹) x1</RA_Make_600mmSiegeShell_Toxic.label>
+  <MakeRA_Ammo_600mmSiegeShell_Toxic.label>制作 600mm 攻城臼炮弹 (毒气弹) x1</MakeRA_Ammo_600mmSiegeShell_Toxic.label>
+  <RA_Make_600mmSiegeShell_Toxic.description>制作 1 发 600mm 攻城臼炮弹 (毒气弹)。</RA_Make_600mmSiegeShell_Toxic.description>
+  <MakeRA_Ammo_600mmSiegeShell_Toxic.description>制作 1 发 600mm 攻城臼炮弹 (毒气弹)。</MakeRA_Ammo_600mmSiegeShell_Toxic.description>
+  <RA_Make_600mmSiegeShell_Toxic.jobString>正在制作 600mm 攻城臼炮弹 (毒气弹)。</RA_Make_600mmSiegeShell_Toxic.jobString>
+  <MakeRA_Ammo_600mmSiegeShell_Toxic.jobString>正在制作 600mm 攻城臼炮弹 (毒气弹)。</MakeRA_Ammo_600mmSiegeShell_Toxic.jobString>
 </LanguageData>

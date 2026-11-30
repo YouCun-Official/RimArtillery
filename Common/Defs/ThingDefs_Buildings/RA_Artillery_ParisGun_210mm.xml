@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_ParisGun_210mm</defName>
+    <label>Paris Gun 210mm super-heavy cannon</label>
+    <description>The legendary German First World War stratosphere cannon. Built to lob 210mm shells over 130 kilometers, this monumental emplacement demands immense resources and slow maintenance between shots, but dominates distant world map targets.</description>
+    <size>(4,4)</size>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <graphicData>
+      <drawSize>(5.2,5.2)</drawSize>
+    </graphicData>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>420</costStuffCount>
+    <costList>
+      <Steel>900</Steel>
+      <Plasteel>120</Plasteel>
+      <ComponentIndustrial>28</ComponentIndustrial>
+      <ReinforcedBarrel>4</ReinforcedBarrel>
+    </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>420</costStuffCount>
+      <costList>
+        <Steel>900</Steel>
+        <Plasteel>120</Plasteel>
+        <ComponentIndustrial>28</ComponentIndustrial>
+      </costList>
+    </costListForDifficulty>    <statBases>
+      <MaxHitPoints>950</MaxHitPoints>
+      <WorkToBuild>28000</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_ParisGun_210mm</turretGunDef>
+      <turretBurstWarmupTime>7.5</turretBurstWarmupTime>
+      <turretBurstCooldownTime>62.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_ParisGun_210mm</defName>
+    <label>Paris Gun 210mm super-heavy cannon</label>
+    <description>An impossibly long 210mm rifled super-cannon barrel engineered to fire projectiles into the stratosphere.</description>
+    <recoilPower>6.0</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_210mmParisShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>7.5</warmupTime>
+        <forcedMissRadius>11.5</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>11.5</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>65</minRange>
+        <range>1800</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>34</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_Type98_320mm</defName>
+    <label>Type 98 320mm spigot mortar</label>
+    <description>A crude yet terrifyingly destructive Japanese 320mm spigot mortar nicknamed the Flying Trash Can. Easily built with early industrial technology, it lobs massive 300-kilogram bombs with atrocious accuracy but devastating blast radius.</description>
+    <size>(4,4)</size>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <graphicData>
+      <drawSize>(5.0,5.0)</drawSize>
+    </graphicData>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>260</costStuffCount>
+    <costList>
+      <Steel>550</Steel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>260</costStuffCount>
+      <costList>
+        <Steel>550</Steel>
+        <ComponentIndustrial>10</ComponentIndustrial>
+      </costList>
+    </costListForDifficulty>    <statBases>
+      <MaxHitPoints>720</MaxHitPoints>
+      <WorkToBuild>18000</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_Type98_320mm</turretGunDef>
+      <turretBurstWarmupTime>6.2</turretBurstWarmupTime>
+      <turretBurstCooldownTime>55.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_Type98_320mm</defName>
+    <label>Type 98 320mm spigot mortar</label>
+    <description>A massive solid-steel spigot shaft that launches oversized 320mm high-explosive mortar bombs.</description>
+    <recoilPower>5.2</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_320mmSpigotShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>6.2</warmupTime>
+        <forcedMissRadius>13.5</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>13.5</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>26</minRange>
+        <range>360</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>32</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

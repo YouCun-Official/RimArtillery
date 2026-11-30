@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_Koksan_170mm</defName>
+    <label>M1978 Koksan 170mm long-range gun</label>
+    <description>An unconventional 170mm ultra-long-barreled cannon designed to outrange standard 155mm artillery batteries. It trades rate of fire for overwhelming stand-off counter-battery reach.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>210</costStuffCount>
+    <costList>
+      <Steel>400</Steel>
+      <Plasteel>45</Plasteel>
+      <ComponentIndustrial>16</ComponentIndustrial>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>210</costStuffCount>
+      <costList>
+        <Steel>400</Steel>
+        <Plasteel>45</Plasteel>
+        <ComponentIndustrial>16</ComponentIndustrial>
+      </costList>
+    </costListForDifficulty>    <statBases>
+      <MaxHitPoints>620</MaxHitPoints>
+      <WorkToBuild>15500</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_Koksan_170mm</turretGunDef>
+      <turretBurstWarmupTime>5.8</turretBurstWarmupTime>
+      <turretBurstCooldownTime>50.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_Koksan_170mm</defName>
+    <label>M1978 Koksan 170mm long-range gun</label>
+    <description>An exceptionally long 170mm rifled gun barrel built for deep counter-battery fire.</description>
+    <recoilPower>4.6</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_170mmLongRangeShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>5.8</warmupTime>
+        <forcedMissRadius>5.4</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>5.4</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>52</minRange>
+        <range>1450</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>27</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

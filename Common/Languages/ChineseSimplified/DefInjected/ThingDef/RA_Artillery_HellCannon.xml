@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Turret_HellCannon.label>地狱加农炮</RA_Turret_HellCannon.label>
+  <RA_Turret_HellCannon.description>由钢管粗制焊接而成的土制曲射大炮，专门发射改装触发引信的“神圣丙烷罐”。火炮与弹药造价极其低廉、爆炸波及范围宽广，但精度极差且单发穿甲与伤害偏低。</RA_Turret_HellCannon.description>
+  <RA_Gun_HellCannon.label>地狱加农炮</RA_Gun_HellCannon.label>
+  <RA_Gun_HellCannon.description>一根用废旧钢管焊接而成的土制发射管，用于抛射装满燃气的丙烷罐。</RA_Gun_HellCannon.description>
+</LanguageData>

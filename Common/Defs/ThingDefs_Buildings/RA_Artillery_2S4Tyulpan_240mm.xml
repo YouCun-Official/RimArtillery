@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_2S4Tyulpan_240mm</defName>
+    <label>2S4 Tyulpan 240mm heavy mortar</label>
+    <description>The largest mortar system in active modern service. Firing colossal 240mm mines along steep high-angle trajectories, it excels at leveling fortified strongpoints and urban citadels.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>220</costStuffCount>
+    <costList>
+      <Steel>420</Steel>
+      <Plasteel>55</Plasteel>
+      <ComponentIndustrial>18</ComponentIndustrial>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>220</costStuffCount>
+      <costList>
+        <Steel>420</Steel>
+        <Plasteel>55</Plasteel>
+        <ComponentIndustrial>18</ComponentIndustrial>
+      </costList>
+    </costListForDifficulty>    <statBases>
+      <MaxHitPoints>680</MaxHitPoints>
+      <WorkToBuild>16500</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_2S4Tyulpan_240mm</turretGunDef>
+      <turretBurstWarmupTime>5.4</turretBurstWarmupTime>
+      <turretBurstCooldownTime>48.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_2S4Tyulpan_240mm</defName>
+    <label>2S4 Tyulpan 240mm heavy mortar</label>
+    <description>A breech-loading 240mm heavy mortar tube capable of hurling devastating demolition mines.</description>
+    <recoilPower>5.0</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_240mmHeavyMortarShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>5.4</warmupTime>
+        <forcedMissRadius>4.6</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>4.6</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>26</minRange>
+        <range>780</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>30</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

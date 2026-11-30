@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_SchwererGustav_800mm</defName>
+    <label>Schwerer Gustav 800mm railway gun</label>
+    <description>The largest-caliber rifled cannon ever used in combat. This colossal 800mm wonder emplacement requires a staggering fortune in steel, plasteel, and engineering labor and fires agonizingly slowly, yet a single shell obliterates entire fortifications.</description>
+    <size>(5,5)</size>
+    <interactionCellOffset>(0,0,-3)</interactionCellOffset>
+    <graphicData>
+      <drawSize>(6.6,6.6)</drawSize>
+    </graphicData>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>800</costStuffCount>
+    <costList>
+      <Steel>2200</Steel>
+      <Plasteel>300</Plasteel>
+      <ComponentIndustrial>50</ComponentIndustrial>
+      <ComponentSpacer>4</ComponentSpacer>
+      <ReinforcedBarrel>8</ReinforcedBarrel>
+    </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>800</costStuffCount>
+      <costList>
+        <Steel>2200</Steel>
+        <Plasteel>300</Plasteel>
+        <ComponentIndustrial>50</ComponentIndustrial>
+        <ComponentSpacer>4</ComponentSpacer>
+      </costList>
+    </costListForDifficulty>    <statBases>
+      <MaxHitPoints>2200</MaxHitPoints>
+      <WorkToBuild>60000</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_SchwererGustav_800mm</turretGunDef>
+      <turretBurstWarmupTime>10.0</turretBurstWarmupTime>
+      <turretBurstCooldownTime>110.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_SchwererGustav_800mm</defName>
+    <label>Schwerer Gustav 800mm railway gun</label>
+    <description>A titanic 800mm rifled railway gun barrel capable of hurling multi-ton fortress-crushing shells.</description>
+    <recoilPower>8.5</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_800mmRailwayShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>10.0</warmupTime>
+        <forcedMissRadius>8.5</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>8.5</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>75</minRange>
+        <range>1400</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>45</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

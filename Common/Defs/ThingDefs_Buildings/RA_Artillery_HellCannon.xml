@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Portable">
+    <defName>RA_Turret_HellCannon</defName>
+    <label>Hell Cannon</label>
+    <description>An improvised insurgent cannon crudely welded from scrap steel pipe to launch explosive propane gas cylinders. Dirt cheap to build and feed with wide blast coverage, though wildly inaccurate and weak against heavy armor.</description>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>35</costStuffCount>
+    <costList>
+      <Steel>55</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Mass>35</Mass>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_HellCannon</turretGunDef>
+      <turretBurstWarmupTime>3.5</turretBurstWarmupTime>
+      <turretBurstCooldownTime>16.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_HellCannon</defName>
+    <label>Hell Cannon</label>
+    <description>A welded scrap-steel launch tube built to hurl improvised propane cylinders.</description>
+    <recoilPower>2.8</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_HolyPropaneTank_Vanilla</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <forcedMissRadius>12.5</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>12.5</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>14</minRange>
+        <range>180</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>18</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

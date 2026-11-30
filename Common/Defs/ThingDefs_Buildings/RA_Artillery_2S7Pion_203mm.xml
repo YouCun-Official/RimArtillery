@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_2S7Pion_203mm</defName>
+    <label>2S7 Pion / Malka 203mm heavy cannon</label>
+    <description>A high-pressure modern 203mm long-range cannon engineered to strike deep command posts and hardened targets well beyond conventional artillery range.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>230</costStuffCount>
+    <costList>
+      <Steel>440</Steel>
+      <Plasteel>65</Plasteel>
+      <ComponentIndustrial>20</ComponentIndustrial>
+      <ReinforcedBarrel>3</ReinforcedBarrel>
+    </costList>
+    <costListForDifficulty>
+      <difficultyVar>classicMortars</difficultyVar>
+      <costStuffCount>230</costStuffCount>
+      <costList>
+        <Steel>440</Steel>
+        <Plasteel>65</Plasteel>
+        <ComponentIndustrial>20</ComponentIndustrial>
+      </costList>
+    </costListForDifficulty>    <statBases>
+      <MaxHitPoints>700</MaxHitPoints>
+      <WorkToBuild>18000</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_2S7Pion_203mm</turretGunDef>
+      <turretBurstWarmupTime>5.0</turretBurstWarmupTime>
+      <turretBurstCooldownTime>42.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>PrecisionRifling</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_2S7Pion_203mm</defName>
+    <label>2S7 Pion / Malka 203mm heavy cannon</label>
+    <description>A high-velocity 203mm long-range rifled cannon barrel producing a ferocious muzzle blast.</description>
+    <recoilPower>5.2</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_203mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>5.0</warmupTime>
+        <forcedMissRadius>4.5</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>4.5</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>48</minRange>
+        <range>1350</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>31</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

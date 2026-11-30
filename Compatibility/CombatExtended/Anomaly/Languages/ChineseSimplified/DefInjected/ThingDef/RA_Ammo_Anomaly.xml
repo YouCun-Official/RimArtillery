@@ -27,4 +27,25 @@
   <RA_Ammo_75mmInfantryShell_Deadlife.label>75mm 步兵炮弹 (死灵尘弹)</RA_Ammo_75mmInfantryShell_Deadlife.label>
   <RA_Ammo_75mmInfantryShell_Deadlife.description>这种 75mm 步兵炮弹落地后会释放死灵尘，接触尘雾的尸体可能化作蹒跚怪。</RA_Ammo_75mmInfantryShell_Deadlife.description>
   <RA_Bullet_75mmInfantryShell_Deadlife.label>75mm 步兵炮弹 (死灵尘弹)</RA_Bullet_75mmInfantryShell_Deadlife.label>
+  <RA_Ammo_210mmParisShell_Deadlife.label>210mm 平流层炮弹 (死灵尘弹)</RA_Ammo_210mmParisShell_Deadlife.label>
+  <RA_Ammo_210mmParisShell_Deadlife.description>供对应火炮使用的死灵尘弹。弹体落地后会释放死灵尘雾，唤醒范围内的尸体。</RA_Ammo_210mmParisShell_Deadlife.description>
+  <RA_Bullet_210mmParisShell_Deadlife.label>210mm 平流层炮弹 (死灵尘弹)</RA_Bullet_210mmParisShell_Deadlife.label>
+  <RA_Ammo_800mmRailwayShell_Deadlife.label>800mm 铁道巨炮弹 (死灵尘弹)</RA_Ammo_800mmRailwayShell_Deadlife.label>
+  <RA_Ammo_800mmRailwayShell_Deadlife.description>供对应火炮使用的死灵尘弹。弹体落地后会释放死灵尘雾，唤醒范围内的尸体。</RA_Ammo_800mmRailwayShell_Deadlife.description>
+  <RA_Bullet_800mmRailwayShell_Deadlife.label>800mm 铁道巨炮弹 (死灵尘弹)</RA_Bullet_800mmRailwayShell_Deadlife.label>
+  <RA_Ammo_203mmHowitzerShell_Deadlife.label>203mm 重型炮弹 (死灵尘弹)</RA_Ammo_203mmHowitzerShell_Deadlife.label>
+  <RA_Ammo_203mmHowitzerShell_Deadlife.description>供对应火炮使用的死灵尘弹。弹体落地后会释放死灵尘雾，唤醒范围内的尸体。</RA_Ammo_203mmHowitzerShell_Deadlife.description>
+  <RA_Bullet_203mmHowitzerShell_Deadlife.label>203mm 重型炮弹 (死灵尘弹)</RA_Bullet_203mmHowitzerShell_Deadlife.label>
+  <RA_Ammo_320mmSpigotShell_Deadlife.label>320mm 臼炮弹 (死灵尘弹)</RA_Ammo_320mmSpigotShell_Deadlife.label>
+  <RA_Ammo_320mmSpigotShell_Deadlife.description>供对应火炮使用的死灵尘弹。弹体落地后会释放死灵尘雾，唤醒范围内的尸体。</RA_Ammo_320mmSpigotShell_Deadlife.description>
+  <RA_Bullet_320mmSpigotShell_Deadlife.label>320mm 臼炮弹 (死灵尘弹)</RA_Bullet_320mmSpigotShell_Deadlife.label>
+  <RA_Ammo_170mmLongRangeShell_Deadlife.label>170mm 远程炮弹 (死灵尘弹)</RA_Ammo_170mmLongRangeShell_Deadlife.label>
+  <RA_Ammo_170mmLongRangeShell_Deadlife.description>供对应火炮使用的死灵尘弹。弹体落地后会释放死灵尘雾，唤醒范围内的尸体。</RA_Ammo_170mmLongRangeShell_Deadlife.description>
+  <RA_Bullet_170mmLongRangeShell_Deadlife.label>170mm 远程炮弹 (死灵尘弹)</RA_Bullet_170mmLongRangeShell_Deadlife.label>
+  <RA_Ammo_240mmHeavyMortarShell_Deadlife.label>240mm 重型迫击炮弹 (死灵尘弹)</RA_Ammo_240mmHeavyMortarShell_Deadlife.label>
+  <RA_Ammo_240mmHeavyMortarShell_Deadlife.description>供对应火炮使用的死灵尘弹。弹体落地后会释放死灵尘雾，唤醒范围内的尸体。</RA_Ammo_240mmHeavyMortarShell_Deadlife.description>
+  <RA_Bullet_240mmHeavyMortarShell_Deadlife.label>240mm 重型迫击炮弹 (死灵尘弹)</RA_Bullet_240mmHeavyMortarShell_Deadlife.label>
+  <RA_Ammo_600mmSiegeShell_Deadlife.label>600mm 攻城臼炮弹 (死灵尘弹)</RA_Ammo_600mmSiegeShell_Deadlife.label>
+  <RA_Ammo_600mmSiegeShell_Deadlife.description>供对应火炮使用的死灵尘弹。弹体落地后会释放死灵尘雾，唤醒范围内的尸体。</RA_Ammo_600mmSiegeShell_Deadlife.description>
+  <RA_Bullet_600mmSiegeShell_Deadlife.label>600mm 攻城臼炮弹 (死灵尘弹)</RA_Bullet_600mmSiegeShell_Deadlife.label>
 </LanguageData>

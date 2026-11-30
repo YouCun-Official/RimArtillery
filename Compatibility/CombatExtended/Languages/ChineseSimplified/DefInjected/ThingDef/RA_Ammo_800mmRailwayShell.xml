@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Ammo_800mmRailwayShell_HE.label>800mm 铁道巨炮弹 (高爆弹)</RA_Ammo_800mmRailwayShell_HE.label>
+  <RA_Ammo_800mmRailwayShell_HE.description>供对应火炮使用的高爆弹。着地爆炸并向四周抛撒密集破片。</RA_Ammo_800mmRailwayShell_HE.description>
+  <RA_Bullet_800mmRailwayShell_HE.label>800mm 铁道巨炮弹 (高爆弹)</RA_Bullet_800mmRailwayShell_HE.label>
+  <RA_Ammo_800mmRailwayShell_HE_HFuzed.label>800mm 铁道巨炮弹 (空爆弹)</RA_Ammo_800mmRailwayShell_HE_HFuzed.label>
+  <RA_Ammo_800mmRailwayShell_HE_HFuzed.description>供对应火炮使用的定高引信空爆弹。在目标上空引爆并向下方倾泻破片。</RA_Ammo_800mmRailwayShell_HE_HFuzed.description>
+  <RA_Bullet_800mmRailwayShell_HE_HFuzed.label>800mm 铁道巨炮弹 (空爆弹)</RA_Bullet_800mmRailwayShell_HE_HFuzed.label>
+  <RA_Ammo_800mmRailwayShell_Incendiary.label>800mm 铁道巨炮弹 (燃烧弹)</RA_Ammo_800mmRailwayShell_Incendiary.label>
+  <RA_Ammo_800mmRailwayShell_Incendiary.description>供对应火炮使用的燃烧弹。落地后在大范围内泼洒燃烧的凝固汽油。</RA_Ammo_800mmRailwayShell_Incendiary.description>
+  <RA_Bullet_800mmRailwayShell_Incendiary.label>800mm 铁道巨炮弹 (燃烧弹)</RA_Bullet_800mmRailwayShell_Incendiary.label>
+  <RA_Ammo_800mmRailwayShell_EMP.label>800mm 铁道巨炮弹 (电磁脉冲弹)</RA_Ammo_800mmRailwayShell_EMP.label>
+  <RA_Ammo_800mmRailwayShell_EMP.description>供对应火炮使用的电磁脉冲弹。爆炸释放的脉冲可瘫痪机械族与电子设施。</RA_Ammo_800mmRailwayShell_EMP.description>
+  <RA_Bullet_800mmRailwayShell_EMP.label>800mm 铁道巨炮弹 (电磁脉冲弹)</RA_Bullet_800mmRailwayShell_EMP.label>
+  <RA_Ammo_800mmRailwayShell_Firefoam.label>800mm 铁道巨炮弹 (灭火泡沫弹)</RA_Ammo_800mmRailwayShell_Firefoam.label>
+  <RA_Ammo_800mmRailwayShell_Firefoam.description>供对应火炮使用的灭火泡沫弹。落地后喷洒泡沫扑灭大范围火焰。</RA_Ammo_800mmRailwayShell_Firefoam.description>
+  <RA_Bullet_800mmRailwayShell_Firefoam.label>800mm 铁道巨炮弹 (灭火泡沫弹)</RA_Bullet_800mmRailwayShell_Firefoam.label>
+  <RA_Ammo_800mmRailwayShell_Smoke.label>800mm 铁道巨炮弹 (烟雾弹)</RA_Ammo_800mmRailwayShell_Smoke.label>
+  <RA_Ammo_800mmRailwayShell_Smoke.description>供对应火炮使用的烟雾弹。落地后释放浓烟遮蔽战场视野。</RA_Ammo_800mmRailwayShell_Smoke.description>
+  <RA_Bullet_800mmRailwayShell_Smoke.label>800mm 铁道巨炮弹 (烟雾弹)</RA_Bullet_800mmRailwayShell_Smoke.label>
+  <RA_Ammo_800mmRailwayShell_Antigrain.label>800mm 铁道巨炮弹 (反粒子弹头)</RA_Ammo_800mmRailwayShell_Antigrain.label>
+  <RA_Ammo_800mmRailwayShell_Antigrain.description>供对应火炮使用的反粒子弹头。爆炸后会留下弹坑，库存中受损也可能引爆。</RA_Ammo_800mmRailwayShell_Antigrain.description>
+  <RA_Bullet_800mmRailwayShell_Antigrain.label>800mm 铁道巨炮弹 (反粒子弹头)</RA_Bullet_800mmRailwayShell_Antigrain.label>
+</LanguageData>

@@ -1,0 +1,870 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>RA_Ammo210mmParisShells</defName>
+    <label>210mm stratosphere shell</label>
+    <parent>AmmoShells</parent>
+    <iconPath>UI/Icons/ThingCategories/CaliberCannon</iconPath>
+  </ThingCategoryDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>RA_AmmoSet_210mmParisShell</defName>
+    <label>210mm stratosphere shells</label>
+    <isMortarAmmoSet>true</isMortarAmmoSet>
+    <similarTo>AmmoSet_ArtilleryShell</similarTo>
+    <ammoTypes>
+      <RA_Ammo_210mmParisShell_HE>RA_Bullet_210mmParisShell_HE</RA_Ammo_210mmParisShell_HE>
+      <RA_Ammo_210mmParisShell_HE_HFuzed>RA_Bullet_210mmParisShell_HE_HFuzed</RA_Ammo_210mmParisShell_HE_HFuzed>
+      <RA_Ammo_210mmParisShell_Incendiary>RA_Bullet_210mmParisShell_Incendiary</RA_Ammo_210mmParisShell_Incendiary>
+      <RA_Ammo_210mmParisShell_EMP>RA_Bullet_210mmParisShell_EMP</RA_Ammo_210mmParisShell_EMP>
+      <RA_Ammo_210mmParisShell_Firefoam>RA_Bullet_210mmParisShell_Firefoam</RA_Ammo_210mmParisShell_Firefoam>
+      <RA_Ammo_210mmParisShell_Smoke>RA_Bullet_210mmParisShell_Smoke</RA_Ammo_210mmParisShell_Smoke>
+      <RA_Ammo_210mmParisShell_Antigrain>RA_Bullet_210mmParisShell_Antigrain</RA_Ammo_210mmParisShell_Antigrain>
+      <RA_Ammo_210mmParisShell_Toxic MayRequire="Ludeon.RimWorld.Biotech">RA_Bullet_210mmParisShell_Toxic</RA_Ammo_210mmParisShell_Toxic>
+      <RA_Ammo_210mmParisShell_Deadlife MayRequire="Ludeon.RimWorld.Anomaly">RA_Bullet_210mmParisShell_Deadlife</RA_Ammo_210mmParisShell_Deadlife>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+  <ThingDef Class="CombatExtended.AmmoDef" Name="RA_210mmParisShellBase" ParentName="HeavyAmmoBase" Abstract="True">
+    <description>Ultra-long-range 210mm stratosphere artillery shell built for the Paris Gun.</description>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+    </statBases>
+    <thingCategories>
+      <li>RA_Ammo210mmParisShells</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <cookOffFlashScale>40</cookOffFlashScale>
+    <cookOffSound>MortarBomb_Explode</cookOffSound>
+    <isMortarAmmo>true</isMortarAmmo>
+  </ThingDef>
+  <ThingDef Class="CombatExtended.AmmoDef" Name="RA_210mmParisShellCraftableBase" ParentName="RA_210mmParisShellBase" Abstract="True">
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting_TableMachining</li>
+    </tradeTags>
+  </ThingDef>
+  <ThingDef Name="RA_Base210mmParisShellProjectile" ParentName="BaseExplosiveBullet" Abstract="True">
+    <thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+    <graphicData>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>0</speed>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <flyOverhead>true</flyOverhead>
+      <dropsCasings>false</dropsCasings>
+      <gravityFactor>5</gravityFactor>
+      <shellingProps>
+        <iconPath>Things/WorldObjects/Munitions/Mortar</iconPath>
+        <tilesPerTick>0.16</tilesPerTick>
+        <range>45</range>
+        <damage>0.38</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <!-- Existing bills keep their RA_Make_ recipe. CE exposes its Make + ammo-def-name child at the bench. -->
+  <!-- HE -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_210mmParisShellCraftableBase">
+    <defName>RA_Ammo_210mmParisShell_HE</defName>
+    <label>210mm stratosphere shell (HE)</label>
+    <description>High-explosive 210mm stratosphere shell packed for devastating area destruction.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/HE</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>106</Mass>
+      <Bulk>92</Bulk>
+    </statBases>
+    <ammoClass>GrenadeHE</ammoClass>
+    <detonateProjectile>RA_Bullet_210mmParisShell_HE</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base210mmParisShellProjectile">
+    <defName>RA_Bullet_210mmParisShell_HE</defName>
+    <label>210mm stratosphere shell (HE)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/HE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>560</damageAmountBase>
+      <explosionRadius>5.5</explosionRadius>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <preExplosionSpawnSingleThingDef>CraterLarge</preExplosionSpawnSingleThingDef>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Large>55</Fragment_Large>
+          <Fragment_Small>90</Fragment_Small>
+        </fragments>
+      </li>
+    </comps>
+  </ThingDef>
+  <RecipeDef Name="RA_Make_210mmParisShell_HE" ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_210mmParisShell_HE</defName>
+    <label>make 210mm stratosphere shell (HE) x1</label>
+    <description>Make one 210mm stratosphere shell (HE).</description>
+    <jobString>Making 210mm stratosphere shell (HE).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+    <workAmount>9500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>140</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>28</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_210mmParisShell_HE>1</RA_Ammo_210mmParisShell_HE>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_210mmParisShell_HE">
+    <defName>MakeRA_Ammo_210mmParisShell_HE</defName>
+  </RecipeDef>
+  <!-- Airburst -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_210mmParisShellCraftableBase">
+    <defName>RA_Ammo_210mmParisShell_HE_HFuzed</defName>
+    <label>210mm stratosphere shell (airburst HE)</label>
+    <description>A massive 152mm high-explosive shell fitted with a height fuse to blanket a wide area in lethal fragments.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Airburst</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>106</Mass>
+      <Bulk>92</Bulk>
+    </statBases>
+    <ammoClass>GrenadeHETF</ammoClass>
+    <detonateProjectile>RA_Bullet_210mmParisShell_HE</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base210mmParisShellProjectile">
+    <defName>RA_Bullet_210mmParisShell_HE_HFuzed</defName>
+    <label>210mm stratosphere shell (airburst HE)</label>
+    <thingClass>CombatExtended.ProjectileCE_HeightFuse</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Airburst</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Smoke</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <explosionRadius>5.5</explosionRadius>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <aimHeightOffset>12</aimHeightOffset>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0.38</damage>
+      </shellingProps>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragments>
+          <Fragment_Large>48</Fragment_Large>
+          <Fragment_Small>86</Fragment_Small>
+        </fragments>
+        <fragAngleRange>-90~-40</fragAngleRange>
+      </li>
+    </comps>
+  </ThingDef>
+  <RecipeDef Name="RA_Make_210mmParisShell_HE_HFuzed" ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_210mmParisShell_HE_HFuzed</defName>
+    <label>make 210mm stratosphere shell (airburst HE) x1</label>
+    <description>Make one 210mm stratosphere shell (airburst HE).</description>
+    <jobString>Making 210mm stratosphere shell (airburst HE).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+    <skillRequirements>
+      <Crafting>5</Crafting>
+    </skillRequirements>
+    <workAmount>9500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>140</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>28</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_210mmParisShell_HE_HFuzed>1</RA_Ammo_210mmParisShell_HE_HFuzed>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_210mmParisShell_HE_HFuzed">
+    <defName>MakeRA_Ammo_210mmParisShell_HE_HFuzed</defName>
+  </RecipeDef>
+  <!-- Incendiary -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_210mmParisShellCraftableBase">
+    <defName>RA_Ammo_210mmParisShell_Incendiary</defName>
+    <label>210mm stratosphere shell (incendiary)</label>
+    <description>A massive 152mm incendiary shell that engulfs a vast area in burning prometheum.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Incendiary</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>106</Mass>
+      <Bulk>92</Bulk>
+    </statBases>
+    <ammoClass>GrenadeIncendiary</ammoClass>
+    <detonateProjectile>RA_Bullet_210mmParisShell_Incendiary</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base210mmParisShellProjectile">
+    <defName>RA_Bullet_210mmParisShell_Incendiary</defName>
+    <label>210mm stratosphere shell (incendiary)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Incendiary</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>PrometheumFlame</damageDef>
+      <damageAmountBase>27</damageAmountBase>
+      <explosionRadius>10.2</explosionRadius>
+      <preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.26</preExplosionSpawnChance>
+      <soundExplode>MortarIncendiary_Explode</soundExplode>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+  </ThingDef>
+  <RecipeDef Name="RA_Make_210mmParisShell_Incendiary" ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_210mmParisShell_Incendiary</defName>
+    <label>make 210mm stratosphere shell (incendiary) x1</label>
+    <description>Make one 210mm stratosphere shell (incendiary).</description>
+    <jobString>Making 210mm stratosphere shell (incendiary).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+    <workAmount>9500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>140</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_210mmParisShell_Incendiary>1</RA_Ammo_210mmParisShell_Incendiary>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_210mmParisShell_Incendiary">
+    <defName>MakeRA_Ammo_210mmParisShell_Incendiary</defName>
+  </RecipeDef>
+  <!-- EMP -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_210mmParisShellCraftableBase">
+    <defName>RA_Ammo_210mmParisShell_EMP</defName>
+    <label>210mm stratosphere shell (EMP)</label>
+    <description>A heavy 152mm electromagnetic pulse shell that disables mechanoids and electronics across a huge radius.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/EMP</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>106</Mass>
+      <Bulk>92</Bulk>
+    </statBases>
+    <ammoClass>GrenadeEMP</ammoClass>
+    <detonateProjectile>RA_Bullet_210mmParisShell_EMP</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base210mmParisShellProjectile">
+    <defName>RA_Bullet_210mmParisShell_EMP</defName>
+    <label>210mm stratosphere shell (EMP)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/EMP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>EMP</damageDef>
+      <damageAmountBase>310</damageAmountBase>
+      <explosionRadius>8.2</explosionRadius>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0.21</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <RecipeDef Name="RA_Make_210mmParisShell_EMP" ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_210mmParisShell_EMP</defName>
+    <label>make 210mm stratosphere shell (EMP) x1</label>
+    <description>Make one 210mm stratosphere shell (EMP).</description>
+    <jobString>Making 210mm stratosphere shell (EMP).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+    <workAmount>9500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>140</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_210mmParisShell_EMP>1</RA_Ammo_210mmParisShell_EMP>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_210mmParisShell_EMP">
+    <defName>MakeRA_Ammo_210mmParisShell_EMP</defName>
+  </RecipeDef>
+  <!-- Firefoam -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_210mmParisShellCraftableBase">
+    <defName>RA_Ammo_210mmParisShell_Firefoam</defName>
+    <label>210mm stratosphere shell (firefoam)</label>
+    <description>A heavy 152mm firefighting shell that blankets a massive area in firefoam.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Firefoam</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>106</Mass>
+      <Bulk>92</Bulk>
+      <MarketValue>92</MarketValue>
+    </statBases>
+    <ammoClass>FoamFuel</ammoClass>
+    <detonateProjectile>RA_Bullet_210mmParisShell_Firefoam</detonateProjectile>
+    <spawnAsSiegeAmmo>false</spawnAsSiegeAmmo>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base210mmParisShellProjectile">
+    <defName>RA_Bullet_210mmParisShell_Firefoam</defName>
+    <label>210mm stratosphere shell (firefoam)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Firefoam</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Extinguish</damageDef>
+      <suppressionFactor>0.0</suppressionFactor>
+      <dangerFactor>0.0</dangerFactor>
+      <explosionRadius>7.4</explosionRadius>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>Explosion_EMP</soundExplode>
+      <postExplosionSpawnThingDef>Filth_FireFoam</postExplosionSpawnThingDef>
+      <postExplosionSpawnChance>1</postExplosionSpawnChance>
+      <postExplosionSpawnThingCount>3</postExplosionSpawnThingCount>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <explosionEffect>ExtinguisherExplosion</explosionEffect>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <RecipeDef Name="RA_Make_210mmParisShell_Firefoam" ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_210mmParisShell_Firefoam</defName>
+    <label>make 210mm stratosphere shell (firefoam) x1</label>
+    <description>Make one 210mm stratosphere shell (firefoam).</description>
+    <jobString>Making 210mm stratosphere shell (firefoam).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+      <li>Firefoam</li>
+    </researchPrerequisites>
+    <workAmount>9500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>140</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter>
+          <categories>
+            <li>MeatRaw</li>
+          </categories>
+        </filter>
+        <count>20</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+      <categories>
+        <li>MeatRaw</li>
+      </categories>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_210mmParisShell_Firefoam>1</RA_Ammo_210mmParisShell_Firefoam>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_210mmParisShell_Firefoam">
+    <defName>MakeRA_Ammo_210mmParisShell_Firefoam</defName>
+  </RecipeDef>
+  <!-- Smoke -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_210mmParisShellCraftableBase">
+    <defName>RA_Ammo_210mmParisShell_Smoke</defName>
+    <label>210mm stratosphere shell (smoke)</label>
+    <description>A heavy 152mm smoke shell that blankets a wide battlefield sector in obscuring smoke.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Smoke</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>106</Mass>
+      <Bulk>92</Bulk>
+    </statBases>
+    <ammoClass>Smoke</ammoClass>
+    <detonateProjectile>RA_Bullet_210mmParisShell_Smoke</detonateProjectile>
+    <spawnAsSiegeAmmo>false</spawnAsSiegeAmmo>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base210mmParisShellProjectile">
+    <defName>RA_Bullet_210mmParisShell_Smoke</defName>
+    <label>210mm stratosphere shell (smoke)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Smoke</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Smoke</damageDef>
+      <suppressionFactor>0.0</suppressionFactor>
+      <dangerFactor>0.0</dangerFactor>
+      <explosionRadius>8.8</explosionRadius>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>Explosion_EMP</soundExplode>
+      <postExplosionGasType>BlindSmoke</postExplosionGasType>
+      <preExplosionSpawnChance>1</preExplosionSpawnChance>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <explosionEffect>ExtinguisherExplosion</explosionEffect>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <RecipeDef Name="RA_Make_210mmParisShell_Smoke" ParentName="ArtilleryAmmoRecipeBase">
+    <defName>RA_Make_210mmParisShell_Smoke</defName>
+    <label>make 210mm stratosphere shell (smoke) x1</label>
+    <description>Make one 210mm stratosphere shell (smoke).</description>
+    <jobString>Making 210mm stratosphere shell (smoke).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+    <workAmount>9500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>140</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_210mmParisShell_Smoke>1</RA_Ammo_210mmParisShell_Smoke>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_210mmParisShell_Smoke">
+    <defName>MakeRA_Ammo_210mmParisShell_Smoke</defName>
+  </RecipeDef>
+  <!-- Antigrain -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_210mmParisShellBase">
+    <defName>RA_Ammo_210mmParisShell_Antigrain</defName>
+    <label>210mm stratosphere shell (antigrain)</label>
+    <description>A rare 210mm stratosphere shell carrying an antigrain warhead. The blast leaves a crater. A damaged shell can detonate in storage.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Antigrain</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>106</Mass>
+      <Bulk>92</Bulk>
+      <MarketValue>1800</MarketValue>
+    </statBases>
+    <thingSetMakerTags>
+      <li>RewardStandardCore</li>
+    </thingSetMakerTags>
+    <tradeTags>
+      <li>CE_AutoEnableTrade_Sellable</li>
+    </tradeTags>
+    <ammoClass>Antigrain</ammoClass>
+    <comps>
+      <li Class="CompProperties_Explosive">
+        <explosiveRadius>14.9</explosiveRadius>
+        <damageAmountBase>300</damageAmountBase>
+        <explosiveDamageType>BombSuper</explosiveDamageType>
+        <startWickHitPointsPercent>0.7</startWickHitPointsPercent>
+        <chanceToStartFire>0.22</chanceToStartFire>
+        <damageFalloff>true</damageFalloff>
+        <explosionEffect>GiantExplosion</explosionEffect>
+        <explosionSound>Explosion_GiantBomb</explosionSound>
+        <preExplosionSpawnSingleThingDef>CraterLarge</preExplosionSpawnSingleThingDef>
+        <wickTicks>60~120</wickTicks>
+        <explodeOnKilled>True</explodeOnKilled>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base210mmParisShellProjectile">
+    <defName>RA_Bullet_210mmParisShell_Antigrain</defName>
+    <label>210mm stratosphere shell (antigrain)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Antigrain</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>BombSuper</damageDef>
+      <damageAmountBase>800</damageAmountBase>
+      <explosionRadius>50</explosionRadius>
+      <explosionChanceToStartFire>0.22</explosionChanceToStartFire>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <explosionEffect>GiantExplosion</explosionEffect>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>Explosion_GiantBomb</soundExplode>
+      <preExplosionSpawnSingleThingDef>CraterLarge</preExplosionSpawnSingleThingDef>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0.85</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <!-- Toxic -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_210mmParisShellCraftableBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RA_Ammo_210mmParisShell_Toxic</defName>
+    <label>210mm stratosphere shell (toxic)</label>
+    <description>A heavy 152mm gas shell that lands intact and releases tox gas at the impact site.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Toxic</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>106</Mass>
+      <Bulk>92</Bulk>
+    </statBases>
+    <ammoClass>Toxic</ammoClass>
+    <detonateProjectile>RA_Bullet_210mmParisShell_Toxic</detonateProjectile>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base210mmParisShellProjectile" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RA_Bullet_210mmParisShell_Toxic</defName>
+    <label>210mm stratosphere shell (toxic)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Toxic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>ToxGas</damageDef>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <explosionRadius>0.1</explosionRadius>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>ToxicShellLanded</soundExplode>
+      <postExplosionSpawnThingDef>Shell_Toxic_Releasing</postExplosionSpawnThingDef>
+      <postExplosionSpawnThingDefWater>Shell_Toxic_Releasing_Water</postExplosionSpawnThingDefWater>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0.19</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <RecipeDef Name="RA_Make_210mmParisShell_Toxic" ParentName="ArtilleryAmmoRecipeBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RA_Make_210mmParisShell_Toxic</defName>
+    <label>make 210mm stratosphere shell (toxic) x1</label>
+    <description>Make one 210mm stratosphere shell (toxic).</description>
+    <jobString>Making 210mm stratosphere shell (toxic).</jobString>
+    <researchPrerequisite Inherit="False" />
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+      <li>ToxGas</li>
+    </researchPrerequisites>
+    <workAmount>9500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>140</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Prometheum</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Prometheum</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_210mmParisShell_Toxic>1</RA_Ammo_210mmParisShell_Toxic>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_210mmParisShell_Toxic" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MakeRA_Ammo_210mmParisShell_Toxic</defName>
+  </RecipeDef>
+  <!-- Deadlife -->
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="RA_210mmParisShellBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>RA_Ammo_210mmParisShell_Deadlife</defName>
+    <label>210mm stratosphere shell (deadlife dust)</label>
+    <description>A heavy 152mm shell that releases deadlife dust on impact. Corpses exposed to the dust can rise as shamblers.</description>
+    <graphicData>
+      <texPath>Things/Ammo/Mortar/Deadlife</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>106</Mass>
+      <Bulk>92</Bulk>
+    </statBases>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+    </tradeTags>
+    <ammoClass>Deadlife</ammoClass>
+    <detonateProjectile>RA_Bullet_210mmParisShell_Deadlife</detonateProjectile>
+    <spawnAsSiegeAmmo>false</spawnAsSiegeAmmo>
+  </ThingDef>
+  <ThingDef ParentName="RA_Base210mmParisShellProjectile" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>RA_Bullet_210mmParisShell_Deadlife</defName>
+    <label>210mm stratosphere shell (deadlife dust)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Deadlife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>DeadlifeDust</damageDef>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <explosionRadius>0.1</explosionRadius>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <soundExplode>ToxicShellLanded</soundExplode>
+      <postExplosionSpawnThingDef>Shell_Deadlife_Releasing</postExplosionSpawnThingDef>
+      <flyOverhead>true</flyOverhead>
+      <shellingProps>
+        <damage>0</damage>
+      </shellingProps>
+    </projectile>
+  </ThingDef>
+  <RecipeDef Name="RA_Make_210mmParisShell_Deadlife" ParentName="AmmoRecipeBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>RA_Make_210mmParisShell_Deadlife</defName>
+    <label>make 210mm stratosphere shell (deadlife dust) x1</label>
+    <description>Make one 210mm stratosphere shell (deadlife dust).</description>
+    <jobString>Making 210mm stratosphere shell (deadlife dust).</jobString>
+    <researchPrerequisites>
+      <li>DeadlifeDust</li>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+    <skillRequirements>
+      <Crafting>4</Crafting>
+    </skillRequirements>
+    <workAmount>9500</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>140</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Bioferrite</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Bioferrite</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RA_Ammo_210mmParisShell_Deadlife>1</RA_Ammo_210mmParisShell_Deadlife>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RA_Make_210mmParisShell_Deadlife" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MakeRA_Ammo_210mmParisShell_Deadlife</defName>
+    <recipeUsers Inherit="false">
+      <li>BioferriteShaper</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>
