@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Portable">
+    <defName>RA_Turret_Type92_70mm</defName>
+    <label>Type 92 70mm battalion gun</label>
+    <description>An ultra-light Japanese 70mm battalion support gun. Compact enough to be packed and carried through rough terrain, it delivers rapid, accurate close-support fire with a tiny minimum deadzone, though its short stubby barrel limits maximum range and shell weight.</description>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>45</costStuffCount>
+    <costList>
+      <Steel>65</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>190</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Mass>25</Mass>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_Type92_70mm</turretGunDef>
+      <turretBurstWarmupTime>2.0</turretBurstWarmupTime>
+      <turretBurstCooldownTime>12.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_Type92_70mm</defName>
+    <label>Type 92 70mm battalion gun</label>
+    <description>An ultra-short 70mm mountain-capable infantry gun barrel engineered for steep high-angle close support.</description>
+    <recoilPower>2.0</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_70mmBattalionShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>2.0</warmupTime>
+        <forcedMissRadius>5.0</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>5.0</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>12</minRange>
+        <range>280</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>12</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

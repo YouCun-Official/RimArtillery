@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_leFH18_105mm</defName>
+    <label>10.5 cm leFH 18 light field howitzer</label>
+    <description>The backbone of German divisional artillery throughout the Second World War. Its 28-caliber barrel gives it substantially longer range, tighter accuracy, and faster handling than early Great War 105mm howitzers.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>120</costStuffCount>
+    <costList>
+      <Steel>200</Steel>
+      <ComponentIndustrial>9</ComponentIndustrial>
+      <ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>410</MaxHitPoints>
+      <WorkToBuild>7200</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_leFH18_105mm</turretGunDef>
+      <turretBurstWarmupTime>3.8</turretBurstWarmupTime>
+      <turretBurstCooldownTime>27.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_leFH18_105mm</defName>
+    <label>10.5 cm leFH 18 light field howitzer</label>
+    <description>A 28-caliber 105mm German field howitzer barrel balancing range, accuracy, and destructive power.</description>
+    <recoilPower>3.2</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_105mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>3.8</warmupTime>
+        <forcedMissRadius>6.5</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>6.5</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>30</minRange>
+        <range>680</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>19</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

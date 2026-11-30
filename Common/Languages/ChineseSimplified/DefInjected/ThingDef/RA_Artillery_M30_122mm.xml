@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Turret_M30_122mm.label>M1938 (M-30) 式 122mm 榴弹炮</RA_Turret_M30_122mm.label>
+  <RA_Turret_M30_122mm.description>由彼得罗夫团队于二战前夕定型的苏军主力 122mm 师属榴弹炮。炮架坚固耐用、仰角宽广，在射速、射程与单发威力之间取得了极佳平衡。</RA_Turret_M30_122mm.description>
+  <RA_Gun_M30_122mm.label>M1938 (M-30) 式 122mm 榴弹炮</RA_Gun_M30_122mm.label>
+  <RA_Gun_M30_122mm.description>一根坚固耐用的苏制 122mm 师属榴弹炮炮管，适合大仰角远距离持续曲射支援。</RA_Gun_M30_122mm.description>
+  <RA_Bullet_122mmHowitzerShell_HE_Vanilla.label>122mm 榴弹 (高爆弹)</RA_Bullet_122mmHowitzerShell_HE_Vanilla.label>
+</LanguageData>

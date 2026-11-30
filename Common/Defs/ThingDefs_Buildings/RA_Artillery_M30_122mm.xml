@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_M30_122mm</defName>
+    <label>M1938 (M-30) 122mm howitzer</label>
+    <description>A rugged Soviet 122mm divisional howitzer designed by the Petrov team on the eve of the Second World War. Combining a sturdy carriage, high elevation, and hard-hitting 122mm shells, it strikes a balanced middle ground between 105mm light howitzers and heavy 155mm siege pieces.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>135</costStuffCount>
+    <costList>
+      <Steel>230</Steel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>460</MaxHitPoints>
+      <WorkToBuild>8200</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_M30_122mm</turretGunDef>
+      <turretBurstWarmupTime>4.6</turretBurstWarmupTime>
+      <turretBurstCooldownTime>36.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_M30_122mm</defName>
+    <label>M1938 (M-30) 122mm howitzer</label>
+    <description>A durable Soviet 122mm divisional howitzer barrel engineered for reliable high-angle indirect fire.</description>
+    <recoilPower>3.5</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_122mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>4.6</warmupTime>
+        <forcedMissRadius>7.0</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>7.0</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>32</minRange>
+        <range>660</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>21</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

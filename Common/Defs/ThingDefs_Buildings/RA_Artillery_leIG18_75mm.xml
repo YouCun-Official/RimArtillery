@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Portable">
+    <defName>RA_Turret_leIG18_75mm</defName>
+    <label>le.IG 18 75mm light infantry gun</label>
+    <description>A compact German 75mm close-support infantry gun. Lightweight enough to be relocated with the squad, its wide elevation arc gives it a very short minimum range, rapid fire, and tight accuracy at the cost of shorter maximum reach.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>65</costStuffCount>
+    <costList>
+      <Steel>95</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <WorkToBuild>3200</WorkToBuild>
+      <Mass>45</Mass>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_leIG18_75mm</turretGunDef>
+      <turretBurstWarmupTime>2.2</turretBurstWarmupTime>
+      <turretBurstCooldownTime>14.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_leIG18_75mm</defName>
+    <label>le.IG 18 75mm light infantry gun</label>
+    <description>A short-barreled 75mm break-action infantry gun designed for rapid, accurate close-range indirect support.</description>
+    <recoilPower>2.5</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_75mmInfantryShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>2.2</warmupTime>
+        <forcedMissRadius>5.5</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>5.5</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>16</minRange>
+        <range>360</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>14</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

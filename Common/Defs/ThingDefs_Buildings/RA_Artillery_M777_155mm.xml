@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_M777_155mm</defName>
+    <label>M777 155mm ultralight howitzer</label>
+    <description>A modern 39-caliber 155mm ultralight towed howitzer built extensively from titanium alloys. Despite its heavy caliber, its drastically reduced weight allows it to be uninstalled and airlifted, while digital fire control yields exceptional precision.</description>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>140</costStuffCount>
+    <costList>
+      <Steel>220</Steel>
+      <Plasteel>85</Plasteel>
+      <ComponentIndustrial>18</ComponentIndustrial>
+      <ComponentSpacer>3</ComponentSpacer>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>16500</WorkToBuild>
+      <Mass>120</Mass>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_M777_155mm</turretGunDef>
+      <turretBurstWarmupTime>3.4</turretBurstWarmupTime>
+      <turretBurstCooldownTime>30.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>PrecisionRifling</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_M777_155mm</defName>
+    <label>M777 155mm ultralight howitzer</label>
+    <description>A titanium-framed 39-caliber 155mm howitzer barrel equipped with digital fire control.</description>
+    <recoilPower>3.6</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>3.4</warmupTime>
+        <forcedMissRadius>3.8</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>3.8</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>36</minRange>
+        <range>1050</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>26</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

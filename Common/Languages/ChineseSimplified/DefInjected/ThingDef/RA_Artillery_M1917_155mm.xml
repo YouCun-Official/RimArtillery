@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Turret_M1917_155mm.label>施耐德 M1917 式 155mm 榴弹炮</RA_Turret_M1917_155mm.label>
+  <RA_Turret_M1917_155mm.description>一战最成功的法国 155mm 级牵引榴弹炮，曾被法军与美军远征军广泛列装并服役至二战。装填沉重缓慢，但单发 155mm 重型榴弹拥有毁灭性的破片与拆工事威力。</RA_Turret_M1917_155mm.description>
+  <RA_Gun_M1917_155mm.label>施耐德 M1917 式 155mm 榴弹炮</RA_Gun_M1917_155mm.label>
+  <RA_Gun_M1917_155mm.description>一根厚重的施耐德 155mm 榴弹炮炮管，用于远距离发射大口径分装重型榴弹。</RA_Gun_M1917_155mm.description>
+  <RA_Bullet_155mmHowitzerShell_HE_Vanilla.label>155mm 榴弹 (高爆弹)</RA_Bullet_155mmHowitzerShell_HE_Vanilla.label>
+</LanguageData>

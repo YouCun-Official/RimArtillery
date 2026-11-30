@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_QF25Pdr_345Inch</defName>
+    <label>QF 25-pounder gun-howitzer</label>
+    <description>Widely regarded as one of the finest light field pieces of the Second World War. Its signature circular firing platform allows rapid 360-degree traverse, delivering fast, accurate 3.45-inch fire across long distances.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>105</costStuffCount>
+    <costList>
+      <Steel>175</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>390</MaxHitPoints>
+      <WorkToBuild>6400</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_QF25Pdr_345Inch</turretGunDef>
+      <turretBurstWarmupTime>2.6</turretBurstWarmupTime>
+      <turretBurstCooldownTime>18.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_QF25Pdr_345Inch</defName>
+    <label>QF 25-pounder gun-howitzer</label>
+    <description>A versatile 3.45-inch Commonwealth gun-howitzer barrel mounted on a fast-traversing circular turntable.</description>
+    <recoilPower>3.0</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_25PdrShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>2.6</warmupTime>
+        <forcedMissRadius>6.2</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>6.2</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>28</minRange>
+        <range>700</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>17</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Turret_leIG18_75mm.label>le.IG 18 式 75mm 轻型步兵炮</RA_Turret_leIG18_75mm.label>
+  <RA_Turret_leIG18_75mm.description>德军团/营级近距支援轻型步兵炮。结构紧凑、重量轻便且可卸载转移，大仰角赋予它极小的射击死区、极快的射速与优秀的近距精度，但最大射程有限且无法跨地图炮击。</RA_Turret_leIG18_75mm.description>
+  <RA_Gun_leIG18_75mm.label>le.IG 18 式 75mm 轻型步兵炮</RA_Gun_leIG18_75mm.label>
+  <RA_Gun_leIG18_75mm.description>一根短身管撅把式 75mm 轻型步兵炮炮管，专为近距高射速伴随火力支援设计。</RA_Gun_leIG18_75mm.description>
+  <RA_Bullet_75mmInfantryShell_HE_Vanilla.label>75mm 步兵炮弹 (高爆弹)</RA_Bullet_75mmInfantryShell_HE_Vanilla.label>
+</LanguageData>

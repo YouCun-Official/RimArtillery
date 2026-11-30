@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Turret_Type92_70mm.label>九二式 70mm 步兵炮</RA_Turret_Type92_70mm.label>
+  <RA_Turret_Type92_70mm.description>极为轻便的营属 70mm 步兵炮，全重极轻、可在轻型地面快速架设并打包随军转移。大仰角短炮管赋予它极小的射击死区与极快的射速，适合复杂地形伴随步兵近距曲射支援，但最大射程与单发威力有限。</RA_Turret_Type92_70mm.description>
+  <RA_Gun_Type92_70mm.label>九二式 70mm 步兵炮</RA_Gun_Type92_70mm.label>
+  <RA_Gun_Type92_70mm.description>一根极短的 70mm 山地营属步兵炮炮管，专为近距大仰角快射火力支援设计。</RA_Gun_Type92_70mm.description>
+  <RA_Bullet_70mmBattalionShell_HE_Vanilla.label>70mm 步兵炮弹 (高爆弹)</RA_Bullet_70mmBattalionShell_HE_Vanilla.label>
+</LanguageData>

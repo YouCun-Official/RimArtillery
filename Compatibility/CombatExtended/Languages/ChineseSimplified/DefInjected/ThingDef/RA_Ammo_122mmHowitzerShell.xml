@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Ammo_122mmHowitzerShell_HE.label>122mm 榴弹 (高爆弹)</RA_Ammo_122mmHowitzerShell_HE.label>
+  <RA_Ammo_122mmHowitzerShell_HE.description>供 122mm 师属榴弹炮使用的高爆弹。装药充沛、破片密集，兼具杀伤步兵与摧毁工事的能力。</RA_Ammo_122mmHowitzerShell_HE.description>
+  <RA_Bullet_122mmHowitzerShell_HE.label>122mm 榴弹 (高爆弹)</RA_Bullet_122mmHowitzerShell_HE.label>
+  <RA_Ammo_122mmHowitzerShell_HE_HFuzed.label>122mm 榴弹 (空爆弹)</RA_Ammo_122mmHowitzerShell_HE_HFuzed.label>
+  <RA_Ammo_122mmHowitzerShell_HE_HFuzed.description>供 122mm 师属榴弹炮使用的定高引信空爆弹。在掩体上方炸开，向广阔区域倾泻密集重破片。</RA_Ammo_122mmHowitzerShell_HE_HFuzed.description>
+  <RA_Bullet_122mmHowitzerShell_HE_HFuzed.label>122mm 榴弹 (空爆弹)</RA_Bullet_122mmHowitzerShell_HE_HFuzed.label>
+  <RA_Ammo_122mmHowitzerShell_Incendiary.label>122mm 榴弹 (燃烧弹)</RA_Ammo_122mmHowitzerShell_Incendiary.label>
+  <RA_Ammo_122mmHowitzerShell_Incendiary.description>供 122mm 师属榴弹炮使用的燃烧弹。落地后会在大范围内泼洒燃烧的凝固汽油。</RA_Ammo_122mmHowitzerShell_Incendiary.description>
+  <RA_Bullet_122mmHowitzerShell_Incendiary.label>122mm 榴弹 (燃烧弹)</RA_Bullet_122mmHowitzerShell_Incendiary.label>
+  <RA_Ammo_122mmHowitzerShell_EMP.label>122mm 榴弹 (电磁脉冲弹)</RA_Ammo_122mmHowitzerShell_EMP.label>
+  <RA_Ammo_122mmHowitzerShell_EMP.description>供 122mm 师属榴弹炮使用的电磁脉冲弹。广阔范围的脉冲可干扰机械族与电子设备。</RA_Ammo_122mmHowitzerShell_EMP.description>
+  <RA_Bullet_122mmHowitzerShell_EMP.label>122mm 榴弹 (电磁脉冲弹)</RA_Bullet_122mmHowitzerShell_EMP.label>
+  <RA_Ammo_122mmHowitzerShell_Firefoam.label>122mm 榴弹 (灭火泡沫弹)</RA_Ammo_122mmHowitzerShell_Firefoam.label>
+  <RA_Ammo_122mmHowitzerShell_Firefoam.description>供 122mm 师属榴弹炮使用的灭火泡沫弹。落地后在大范围内喷洒灭火泡沫。</RA_Ammo_122mmHowitzerShell_Firefoam.description>
+  <RA_Bullet_122mmHowitzerShell_Firefoam.label>122mm 榴弹 (灭火泡沫弹)</RA_Bullet_122mmHowitzerShell_Firefoam.label>
+  <RA_Ammo_122mmHowitzerShell_Smoke.label>122mm 榴弹 (烟雾弹)</RA_Ammo_122mmHowitzerShell_Smoke.label>
+  <RA_Ammo_122mmHowitzerShell_Smoke.description>供 122mm 师属榴弹炮使用的烟雾弹。落地后释放大范围浓烟遮蔽视野。</RA_Ammo_122mmHowitzerShell_Smoke.description>
+  <RA_Bullet_122mmHowitzerShell_Smoke.label>122mm 榴弹 (烟雾弹)</RA_Bullet_122mmHowitzerShell_Smoke.label>
+  <RA_Ammo_122mmHowitzerShell_Antigrain.label>122mm 榴弹 (反粒子弹头)</RA_Ammo_122mmHowitzerShell_Antigrain.label>
+  <RA_Ammo_122mmHowitzerShell_Antigrain.description>这种罕见的 122mm 榴弹装有反粒子弹头，爆炸后会留下弹坑。库存中的炮弹若受损，也可能引爆。</RA_Ammo_122mmHowitzerShell_Antigrain.description>
+  <RA_Bullet_122mmHowitzerShell_Antigrain.label>122mm 榴弹 (反粒子弹头)</RA_Bullet_122mmHowitzerShell_Antigrain.label>
+  <RA_Ammo_122mmHowitzerShell_Toxic.label>122mm 榴弹 (毒气弹)</RA_Ammo_122mmHowitzerShell_Toxic.label>
+  <RA_Ammo_122mmHowitzerShell_Toxic.description>供 122mm 师属榴弹炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_122mmHowitzerShell_Toxic.description>
+  <RA_Bullet_122mmHowitzerShell_Toxic.label>122mm 榴弹 (毒气弹)</RA_Bullet_122mmHowitzerShell_Toxic.label>
+  <RA_Ammo_122mmHowitzerShell_Deadlife.label>122mm 榴弹 (死灵尘弹)</RA_Ammo_122mmHowitzerShell_Deadlife.label>
+  <RA_Ammo_122mmHowitzerShell_Deadlife.description>这种 122mm 榴弹落地后会释放死灵尘，接触尘雾的尸体可能化作蹒跚怪。</RA_Ammo_122mmHowitzerShell_Deadlife.description>
+  <RA_Bullet_122mmHowitzerShell_Deadlife.label>122mm 榴弹 (死灵尘弹)</RA_Bullet_122mmHowitzerShell_Deadlife.label>
+</LanguageData>

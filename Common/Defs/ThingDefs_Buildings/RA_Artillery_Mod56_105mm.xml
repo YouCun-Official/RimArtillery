@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_Mod56_105mm</defName>
+    <label>OTO Melara Mod 56 105mm pack howitzer</label>
+    <description>A remarkably lightweight Italian 105mm mountain pack howitzer that can be dismantled into portable loads. Uniquely among 105mm artillery, it can be uninstalled, carried by caravans, and deployed on light terrain.</description>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>100</costStuffCount>
+    <costList>
+      <Steel>165</Steel>
+      <Plasteel>25</Plasteel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>360</MaxHitPoints>
+      <WorkToBuild>7800</WorkToBuild>
+      <Mass>90</Mass>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_Mod56_105mm</turretGunDef>
+      <turretBurstWarmupTime>3.0</turretBurstWarmupTime>
+      <turretBurstCooldownTime>22.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_Mod56_105mm</defName>
+    <label>OTO Melara Mod 56 105mm pack howitzer</label>
+    <description>A compact 105mm Italian mountain howitzer barrel designed for airborne and alpine fire support.</description>
+    <recoilPower>3.0</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_105mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>3.0</warmupTime>
+        <forcedMissRadius>5.8</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>5.8</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>22</minRange>
+        <range>660</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>18</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

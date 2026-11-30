@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Turret_FH9809_105mm.label>FH 98/09 式 105mm 轻型野战榴弹炮</RA_Turret_FH9809_105mm.label>
+  <RA_Turret_FH9809_105mm.description>德意志帝国由克虏伯加装反后坐系统改进而成的 105mm 轻型野战榴弹炮。专司高仰角大装药曲射，虽射速慢于轻型野战炮，但单发重榴弹能有效摧毁战壕与遮蔽工事。</RA_Turret_FH9809_105mm.description>
+  <RA_Gun_FH9809_105mm.label>FH 98/09 式 105mm 轻型野战榴弹炮</RA_Gun_FH9809_105mm.label>
+  <RA_Gun_FH9809_105mm.description>一根 15.5 倍径短身管克虏伯 105mm 榴弹炮炮管，专为大落角高抛曲射设计。</RA_Gun_FH9809_105mm.description>
+  <RA_Bullet_105mmHowitzerShell_HE_Vanilla.label>105mm 榴弹 (高爆弹)</RA_Bullet_105mmHowitzerShell_HE_Vanilla.label>
+</LanguageData>

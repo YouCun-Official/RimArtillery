@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Turret_ML20_152mm.label>ML-20 (M1937) 式 152mm 加农榴弹炮</RA_Turret_ML20_152mm.label>
+  <RA_Turret_ML20_152mm.description>二战苏军军/集团军级主力 152mm 重型加农榴弹炮。27.9 倍径长身管兼顾极远射程与毁灭性重弹威力，能从远程彻底压制敌方炮兵与坚固工事。</RA_Turret_ML20_152mm.description>
+  <RA_Gun_ML20_152mm.label>ML-20 (M1937) 式 152mm 加农榴弹炮</RA_Gun_ML20_152mm.label>
+  <RA_Gun_ML20_152mm.description>一根 27.9 倍径苏制 152mm 重型加农榴弹炮炮管，专为远程重火力压制打造。</RA_Gun_ML20_152mm.description>
+  <RA_Bullet_152mmHowitzerShell_HE_Vanilla.label>152mm 榴弹 (高爆弹)</RA_Bullet_152mmHowitzerShell_HE_Vanilla.label>
+</LanguageData>

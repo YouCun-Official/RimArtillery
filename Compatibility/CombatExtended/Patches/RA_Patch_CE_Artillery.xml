@@ -230,4 +230,1647 @@
       </verbs>
     </value>
   </Operation>
+  <!-- FH 98/09 105mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_FH9809_105mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>19000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_FH9809_105mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_FH9809_105mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>5.2</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- FH 98/09 105mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.72</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>6.8</reloadTime>
+        <ammoSet>RA_AmmoSet_105mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH9809_105mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_105mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>5.2</warmupTime>
+          <minRange>30</minRange>
+          <range>720</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>18</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- Schneider M1917 155mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M1917_155mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>28000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M1917_155mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M1917_155mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>6.5</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- Schneider M1917 155mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.75</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>11.5</reloadTime>
+        <ammoSet>RA_AmmoSet_155mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M1917_155mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>6.5</warmupTime>
+          <minRange>42</minRange>
+          <range>900</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>24</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- le.IG 18 75mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_leIG18_75mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>11000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Turret_leIG18_75mm"]/statBases</xpath>
+    <value>
+      <Bulk>240</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_leIG18_75mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_leIG18_75mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>3.2</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- le.IG 18 75mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.85</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>3.8</reloadTime>
+        <ammoSet>RA_AmmoSet_75mmInfantryShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leIG18_75mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_75mmInfantryShell_HE</defaultProjectile>
+          <warmupTime>3.2</warmupTime>
+          <minRange>18</minRange>
+          <range>460</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>14</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- Type 92 70mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_Type92_70mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>8500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Turret_Type92_70mm"]/statBases</xpath>
+    <value>
+      <Bulk>170</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_Type92_70mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_Type92_70mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>2.8</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- Type 92 70mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.85</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>3.4</reloadTime>
+        <ammoSet>RA_AmmoSet_70mmBattalionShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Type92_70mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_70mmBattalionShell_HE</defaultProjectile>
+          <warmupTime>2.8</warmupTime>
+          <minRange>14</minRange>
+          <range>360</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>12</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- M1938 (M-30) 122mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M30_122mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>23000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M30_122mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M30_122mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>5.6</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- M1938 (M-30) 122mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.78</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>8.2</reloadTime>
+        <ammoSet>RA_AmmoSet_122mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M30_122mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_122mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>5.6</warmupTime>
+          <minRange>36</minRange>
+          <range>860</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>21</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- 10.5 cm leFH 18 emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_leFH18_105mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>21000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_leFH18_105mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_leFH18_105mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>4.8</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- 10.5 cm leFH 18 gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.78</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>6.2</reloadTime>
+        <ammoSet>RA_AmmoSet_105mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_leFH18_105mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_105mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>4.8</warmupTime>
+          <minRange>34</minRange>
+          <range>880</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>19</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- QF 25-pounder emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_QF25Pdr_345Inch"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>18500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_QF25Pdr_345Inch"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_QF25Pdr_345Inch"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>3.4</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- QF 25-pounder gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.8</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>4.8</reloadTime>
+        <ammoSet>RA_AmmoSet_25PdrShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF25Pdr_345Inch"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_25PdrShell_HE</defaultProjectile>
+          <warmupTime>3.4</warmupTime>
+          <minRange>32</minRange>
+          <range>900</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>17</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- M101 105mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M101_105mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>19500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M101_105mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M101_105mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>4.4</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- M101 105mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.76</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>5.8</reloadTime>
+        <ammoSet>RA_AmmoSet_105mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M101_105mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_105mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>4.4</warmupTime>
+          <minRange>32</minRange>
+          <range>860</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>19</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- ML-20 152mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_ML20_152mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>30000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_ML20_152mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_ML20_152mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>6.2</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- ML-20 152mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.78</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>10.5</reloadTime>
+        <ammoSet>RA_AmmoSet_152mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_ML20_152mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_152mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>6.2</warmupTime>
+          <minRange>46</minRange>
+          <range>1050</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>25</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- Mod 56 105mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_Mod56_105mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>22000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Turret_Mod56_105mm"]/statBases</xpath>
+    <value>
+      <Bulk>350</Bulk>
+    </value>
+  </Operation>  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_Mod56_105mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_Mod56_105mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>3.8</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- Mod 56 105mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.84</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>5.4</reloadTime>
+        <ammoSet>RA_AmmoSet_105mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_Mod56_105mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_105mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>3.8</warmupTime>
+          <minRange>26</minRange>
+          <range>860</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>18</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- D-30 122mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_D30_122mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>26000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_D30_122mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_D30_122mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>4.2</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- D-30 122mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.88</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>6.8</reloadTime>
+        <ammoSet>RA_AmmoSet_122mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_D30_122mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_122mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>4.2</warmupTime>
+          <minRange>34</minRange>
+          <range>1020</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>21</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- FH70 155mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_FH70_155mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>34000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_FH70_155mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_FH70_155mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>5</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- FH70 155mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.92</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>8.5</reloadTime>
+        <ammoSet>RA_AmmoSet_155mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH70_155mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>5</warmupTime>
+          <minRange>42</minRange>
+          <range>1200</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>25</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- M198 155mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M198_155mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>33000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M198_155mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M198_155mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>5.4</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- M198 155mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.95</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>9.2</reloadTime>
+        <ammoSet>RA_AmmoSet_155mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M198_155mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>5.4</warmupTime>
+          <minRange>42</minRange>
+          <range>1180</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>25</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- FH-2000 155mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_FH2000_155mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>40000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_FH2000_155mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_FH2000_155mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>4.6</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- FH-2000 155mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>1.05</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>6.8</reloadTime>
+        <ammoSet>RA_AmmoSet_155mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_FH2000_155mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>4.6</warmupTime>
+          <minRange>46</minRange>
+          <range>1500</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>28</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- M777 155mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M777_155mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>39000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M777_155mm"]/statBases</xpath>
+    <value>
+      <Bulk>450</Bulk>
+    </value>
+  </Operation>  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M777_155mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_M777_155mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>4</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- M777 155mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>1.15</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>7.8</reloadTime>
+        <ammoSet>RA_AmmoSet_155mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_M777_155mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>4</warmupTime>
+          <minRange>40</minRange>
+          <range>1350</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>26</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <!-- AH4 155mm emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_AH4_155mm"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>39000</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Turret_AH4_155mm"]/statBases</xpath>
+    <value>
+      <Bulk>460</Bulk>
+    </value>
+  </Operation>  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_AH4_155mm"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_AH4_155mm"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>3.8</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- AH4 155mm gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>1.18</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>7.5</reloadTime>
+        <ammoSet>RA_AmmoSet_155mmHowitzerShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_AH4_155mm"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE</defaultProjectile>
+          <warmupTime>3.8</warmupTime>
+          <minRange>38</minRange>
+          <range>1350</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>26</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
 </Patch>

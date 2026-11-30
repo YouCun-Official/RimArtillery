@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_D30_122mm</defName>
+    <label>D-30 (2A18) 122mm howitzer</label>
+    <description>An iconic Cold War Soviet 122mm howitzer featuring a distinctive three-legged trail and central jack for rapid 360-degree traverse. Faster to aim, longer-ranged, and more accurate than the older M-30.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>145</costStuffCount>
+    <costList>
+      <Steel>250</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+      <ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>9500</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_D30_122mm</turretGunDef>
+      <turretBurstWarmupTime>3.4</turretBurstWarmupTime>
+      <turretBurstCooldownTime>29.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_D30_122mm</defName>
+    <label>D-30 (2A18) 122mm howitzer</label>
+    <description>A Cold War 122mm Soviet howitzer barrel mounted on a fast-traversing three-trail carriage.</description>
+    <recoilPower>3.4</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_122mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>3.4</warmupTime>
+        <forcedMissRadius>5.6</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>5.6</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>30</minRange>
+        <range>800</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>21</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

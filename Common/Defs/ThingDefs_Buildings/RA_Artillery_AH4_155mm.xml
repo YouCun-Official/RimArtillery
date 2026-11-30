@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_AH4_155mm</defName>
+    <label>AH4 155mm ultralight howitzer</label>
+    <description>A modern Chinese 39-caliber 155mm ultralight howitzer engineered for rapid deployment in high-altitude mountain warfare. Hydro-pneumatic suspension and lightweight alloys allow it to be relocated and emplaced even on light ground with pinpoint accuracy.</description>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>145</costStuffCount>
+    <costList>
+      <Steel>230</Steel>
+      <Plasteel>80</Plasteel>
+      <ComponentIndustrial>18</ComponentIndustrial>
+      <ComponentSpacer>3</ComponentSpacer>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>510</MaxHitPoints>
+      <WorkToBuild>16500</WorkToBuild>
+      <Mass>125</Mass>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_AH4_155mm</turretGunDef>
+      <turretBurstWarmupTime>3.2</turretBurstWarmupTime>
+      <turretBurstCooldownTime>29.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>PrecisionRifling</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_AH4_155mm</defName>
+    <label>AH4 155mm ultralight howitzer</label>
+    <description>A lightweight alloy 39-caliber 155mm howitzer barrel featuring rapid-setup hydro-pneumatic suspension and digital sights.</description>
+    <recoilPower>3.6</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>3.2</warmupTime>
+        <forcedMissRadius>3.6</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>3.6</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>34</minRange>
+        <range>1050</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>26</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

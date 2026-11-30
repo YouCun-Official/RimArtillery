@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_ML20_152mm</defName>
+    <label>ML-20 (M1937) 152mm gun-howitzer</label>
+    <description>A heavy Soviet corps-level 152mm gun-howitzer of the Second World War. Its long 27.9-caliber barrel hurls massive shells over extreme ranges to crush enemy batteries and fortified lines.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>170</costStuffCount>
+    <costList>
+      <Steel>320</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>560</MaxHitPoints>
+      <WorkToBuild>12000</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_ML20_152mm</turretGunDef>
+      <turretBurstWarmupTime>5.2</turretBurstWarmupTime>
+      <turretBurstCooldownTime>42.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_ML20_152mm</defName>
+    <label>ML-20 (M1937) 152mm gun-howitzer</label>
+    <description>A long-barreled 152mm Soviet gun-howitzer tube built for heavy long-range bombardment.</description>
+    <recoilPower>4.2</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_152mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>5.2</warmupTime>
+        <forcedMissRadius>7.2</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>7.2</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>42</minRange>
+        <range>820</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>25</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

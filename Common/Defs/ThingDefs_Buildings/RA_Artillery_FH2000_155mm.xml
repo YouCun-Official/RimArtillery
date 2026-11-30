@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_FH2000_155mm</defName>
+    <label>FH-2000 155mm howitzer</label>
+    <description>One of the world's first operational 52-caliber 155mm towed howitzers, developed in Singapore. Equipped with a diesel APU and hydraulic flick rammer, it achieves unmatched barrel reach and rapid sustained heavy bombardment.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>200</costStuffCount>
+    <costList>
+      <Steel>380</Steel>
+      <Plasteel>65</Plasteel>
+      <ComponentIndustrial>18</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>620</MaxHitPoints>
+      <WorkToBuild>17000</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_FH2000_155mm</turretGunDef>
+      <turretBurstWarmupTime>3.8</turretBurstWarmupTime>
+      <turretBurstCooldownTime>28.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>PrecisionRifling</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_FH2000_155mm</defName>
+    <label>FH-2000 155mm howitzer</label>
+    <description>A long 52-caliber 155mm howitzer barrel paired with hydraulic loading assistance.</description>
+    <recoilPower>4.2</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>3.8</warmupTime>
+        <forcedMissRadius>4.4</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>4.4</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>42</minRange>
+        <range>1200</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>28</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

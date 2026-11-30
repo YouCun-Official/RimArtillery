@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_M198_155mm</defName>
+    <label>M198 155mm howitzer</label>
+    <description>A sturdy Cold War American 39-caliber 155mm towed howitzer that served as the mainstay of US Army and Marine Corps heavy field artillery. Built for durability and consistent long-range precision.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>175</costStuffCount>
+    <costList>
+      <Steel>330</Steel>
+      <Plasteel>40</Plasteel>
+      <ComponentIndustrial>15</ComponentIndustrial>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <WorkToBuild>13500</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_M198_155mm</turretGunDef>
+      <turretBurstWarmupTime>4.5</turretBurstWarmupTime>
+      <turretBurstCooldownTime>36.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_M198_155mm</defName>
+    <label>M198 155mm howitzer</label>
+    <description>A 39-caliber 155mm American towed howitzer barrel built for reliable heavy fire support.</description>
+    <recoilPower>4.0</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>4.5</warmupTime>
+        <forcedMissRadius>5.2</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>5.2</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>38</minRange>
+        <range>920</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>25</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>

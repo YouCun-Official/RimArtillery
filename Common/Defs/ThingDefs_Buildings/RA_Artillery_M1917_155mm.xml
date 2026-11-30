@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RA_BaseArtilleryBuilding_Heavy">
+    <defName>RA_Turret_M1917_155mm</defName>
+    <label>Schneider M1917 155mm howitzer</label>
+    <description>A renowned French 155mm medium towed howitzer widely adopted by both France and the American Expeditionary Forces. Slow to load and heavy to emplace, it delivers devastating 155mm shells capable of obliterating fortifications.</description>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>160</costStuffCount>
+    <costList>
+      <Steel>300</Steel>
+      <Plasteel>20</Plasteel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+      <ReinforcedBarrel>2</ReinforcedBarrel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>520</MaxHitPoints>
+      <WorkToBuild>11000</WorkToBuild>
+    </statBases>
+    <building>
+      <turretGunDef>RA_Gun_M1917_155mm</turretGunDef>
+      <turretBurstWarmupTime>5.5</turretBurstWarmupTime>
+      <turretBurstCooldownTime>45.0</turretBurstCooldownTime>
+    </building>
+    <researchPrerequisites>
+      <li>Mortars</li>
+      <li>GasOperation</li>
+    </researchPrerequisites>
+  </ThingDef>
+  <ThingDef ParentName="RA_BaseArtilleryWeapon">
+    <defName>RA_Gun_M1917_155mm</defName>
+    <label>Schneider M1917 155mm howitzer</label>
+    <description>A heavy 155mm Schneider howitzer barrel built to fire massive separate-loading shells at long range.</description>
+    <recoilPower>4</recoilPower>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <defaultProjectile>RA_Bullet_155mmHowitzerShell_HE_Vanilla</defaultProjectile>
+        <warmupTime>5.5</warmupTime>
+        <forcedMissRadius>7.5</forcedMissRadius>
+        <forcedMissRadiusClassicMortars>7.5</forcedMissRadiusClassicMortars>
+        <isMortar>true</isMortar>
+        <requireLineOfSight>false</requireLineOfSight>
+        <minRange>38</minRange>
+        <range>680</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Mortar_LaunchA</soundCast>
+        <muzzleFlashScale>24</muzzleFlashScale>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+</Defs>
