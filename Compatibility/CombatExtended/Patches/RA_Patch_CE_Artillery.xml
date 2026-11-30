@@ -129,4 +129,105 @@
       </verbs>
     </value>
   </Operation>
+  <!-- QF 18-pounder emplacement -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_QF18Pdr_33Inch"]/statBases/WorkToBuild</xpath>
+    <value>
+      <WorkToBuild>15500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_QF18Pdr_33Inch"]/building/turretBurstCooldownTime</xpath>
+    <value>
+      <turretBurstCooldownTime>2.0</turretBurstCooldownTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Turret_QF18Pdr_33Inch"]/building/turretBurstWarmupTime</xpath>
+    <value>
+      <turretBurstWarmupTime>4.2</turretBurstWarmupTime>
+    </value>
+  </Operation>
+  <!-- QF 18-pounder gun -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]/statBases</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]</xpath>
+      <value>
+        <statBases />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>0.70</SightsEfficiency>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]/weaponTags</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]</xpath>
+      <value>
+        <weaponTags />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]/weaponTags</xpath>
+    <value>
+      <li>TurretGun</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_Charges">
+        <chargeSpeeds>
+          <li>30</li>
+          <li>50</li>
+          <li>70</li>
+          <li>90</li>
+        </chargeSpeeds>
+      </li>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>1</magazineSize>
+        <reloadTime>4.6</reloadTime>
+        <ammoSet>RA_AmmoSet_33InchShell</ammoSet>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RA_Gun_QF18Pdr_33Inch"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+          <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>RA_Bullet_33InchShell_HE</defaultProjectile>
+          <warmupTime>4.2</warmupTime>
+          <minRange>35</minRange>
+          <range>650</range>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>Mortar_LaunchA</soundCast>
+          <muzzleFlashScale>16</muzzleFlashScale>
+          <circularError>1</circularError>
+          <indirectFirePenalty>0.2</indirectFirePenalty>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
 </Patch>

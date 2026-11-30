@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Turret_QF18Pdr_33Inch.label>QF 18 磅野战炮</RA_Turret_QF18Pdr_33Inch.label>
+  <RA_Turret_QF18Pdr_33Inch.description>英联邦在一战中的制式 3.3 英寸速射野战炮。结构坚固可靠、射速迅捷，发射的重型炮弹破片杀伤密集，但早期炮架限制了最大射程。</RA_Turret_QF18Pdr_33Inch.description>
+  <RA_Gun_QF18Pdr_33Inch.label>QF 18 磅野战炮</RA_Gun_QF18Pdr_33Inch.label>
+  <RA_Gun_QF18Pdr_33Inch.description>一根 3.3 英寸速射野战炮炮管，安装在厚重的炮架上。</RA_Gun_QF18Pdr_33Inch.description>
+  <RA_Bullet_33InchShell_HE_Vanilla.label>3.3 英寸炮弹 (高爆弹)</RA_Bullet_33InchShell_HE_Vanilla.label>
+</LanguageData>

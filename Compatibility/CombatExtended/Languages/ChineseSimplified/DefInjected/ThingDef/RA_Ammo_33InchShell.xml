@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Ammo_33InchShell_HE.label>3.3 英寸炮弹 (高爆弹)</RA_Ammo_33InchShell_HE.label>
+  <RA_Ammo_33InchShell_HE.description>供 3.3 英寸野战炮使用的重型高爆弹。厚重弹体着地爆炸后，会向四周抛撒密集的大破片。</RA_Ammo_33InchShell_HE.description>
+  <RA_Bullet_33InchShell_HE.label>3.3 英寸炮弹 (高爆弹)</RA_Bullet_33InchShell_HE.label>
+  <RA_Ammo_33InchShell_HE_HFuzed.label>3.3 英寸炮弹 (空爆弹)</RA_Ammo_33InchShell_HE_HFuzed.label>
+  <RA_Ammo_33InchShell_HE_HFuzed.description>供 3.3 英寸野战炮使用的空爆弹。定高引信使炮弹在地面上方炸开，向下方倾泻密集破片。</RA_Ammo_33InchShell_HE_HFuzed.description>
+  <RA_Bullet_33InchShell_HE_HFuzed.label>3.3 英寸炮弹 (空爆弹)</RA_Bullet_33InchShell_HE_HFuzed.label>
+  <RA_Ammo_33InchShell_Incendiary.label>3.3 英寸炮弹 (燃烧弹)</RA_Ammo_33InchShell_Incendiary.label>
+  <RA_Ammo_33InchShell_Incendiary.description>供 3.3 英寸野战炮使用的燃烧弹。落地后会在大范围内泼洒燃烧的凝固汽油。</RA_Ammo_33InchShell_Incendiary.description>
+  <RA_Bullet_33InchShell_Incendiary.label>3.3 英寸炮弹 (燃烧弹)</RA_Bullet_33InchShell_Incendiary.label>
+  <RA_Ammo_33InchShell_EMP.label>3.3 英寸炮弹 (电磁脉冲弹)</RA_Ammo_33InchShell_EMP.label>
+  <RA_Ammo_33InchShell_EMP.description>供 3.3 英寸野战炮使用的电磁脉冲弹。爆炸释放的脉冲会干扰范围内的机械族和电子设备。</RA_Ammo_33InchShell_EMP.description>
+  <RA_Bullet_33InchShell_EMP.label>3.3 英寸炮弹 (电磁脉冲弹)</RA_Bullet_33InchShell_EMP.label>
+  <RA_Ammo_33InchShell_Firefoam.label>3.3 英寸炮弹 (灭火泡沫弹)</RA_Ammo_33InchShell_Firefoam.label>
+  <RA_Ammo_33InchShell_Firefoam.description>供 3.3 英寸野战炮使用的灭火泡沫弹。落地后喷洒泡沫，扑灭弹着点周围的火焰。</RA_Ammo_33InchShell_Firefoam.description>
+  <RA_Bullet_33InchShell_Firefoam.label>3.3 英寸炮弹 (灭火泡沫弹)</RA_Bullet_33InchShell_Firefoam.label>
+  <RA_Ammo_33InchShell_Smoke.label>3.3 英寸炮弹 (烟雾弹)</RA_Ammo_33InchShell_Smoke.label>
+  <RA_Ammo_33InchShell_Smoke.description>供 3.3 英寸野战炮使用的烟雾弹。落地后释放浓烟，遮蔽弹着点周围的视野。</RA_Ammo_33InchShell_Smoke.description>
+  <RA_Bullet_33InchShell_Smoke.label>3.3 英寸炮弹 (烟雾弹)</RA_Bullet_33InchShell_Smoke.label>
+  <RA_Ammo_33InchShell_Antigrain.label>3.3 英寸炮弹 (反粒子弹头)</RA_Ammo_33InchShell_Antigrain.label>
+  <RA_Ammo_33InchShell_Antigrain.description>这种罕见的 3.3 英寸炮弹装有反粒子弹头，爆炸后会留下弹坑。库存中的炮弹若受损，也可能引爆。</RA_Ammo_33InchShell_Antigrain.description>
+  <RA_Bullet_33InchShell_Antigrain.label>3.3 英寸炮弹 (反粒子弹头)</RA_Bullet_33InchShell_Antigrain.label>
+  <RA_Ammo_33InchShell_Toxic.label>3.3 英寸炮弹 (毒气弹)</RA_Ammo_33InchShell_Toxic.label>
+  <RA_Ammo_33InchShell_Toxic.description>供 3.3 英寸野战炮使用的毒气弹。弹体落地后会持续释放毒气。</RA_Ammo_33InchShell_Toxic.description>
+  <RA_Bullet_33InchShell_Toxic.label>3.3 英寸炮弹 (毒气弹)</RA_Bullet_33InchShell_Toxic.label>
+  <RA_Ammo_33InchShell_Deadlife.label>3.3 英寸炮弹 (死灵尘弹)</RA_Ammo_33InchShell_Deadlife.label>
+  <RA_Ammo_33InchShell_Deadlife.description>这种 3.3 英寸炮弹落地后会释放死灵尘，接触尘雾的尸体可能化作蹒跚怪。</RA_Ammo_33InchShell_Deadlife.description>
+  <RA_Bullet_33InchShell_Deadlife.label>3.3 英寸炮弹 (死灵尘弹)</RA_Bullet_33InchShell_Deadlife.label>
+</LanguageData>

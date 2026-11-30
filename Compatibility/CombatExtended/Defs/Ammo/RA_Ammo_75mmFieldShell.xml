@@ -57,8 +57,8 @@
       <gravityFactor>5</gravityFactor>
       <shellingProps>
         <iconPath>Things/WorldObjects/Munitions/Mortar</iconPath>
-        <tilesPerTick>0.06</tilesPerTick>
-        <range>15</range>
+        <tilesPerTick>0.07</tilesPerTick>
+        <range>12</range>
       </shellingProps>
     </projectile>
   </ThingDef>

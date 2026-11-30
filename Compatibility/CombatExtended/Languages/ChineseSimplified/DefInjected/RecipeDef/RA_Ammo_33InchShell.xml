@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RA_Make_33InchShell_HE.label>制作 3.3 英寸炮弹 (高爆弹) x5</RA_Make_33InchShell_HE.label>
+  <RA_Make_33InchShell_HE.description>制作 5 发 3.3 英寸炮弹 (高爆弹)。</RA_Make_33InchShell_HE.description>
+  <RA_Make_33InchShell_HE.jobString>正在制作 3.3 英寸炮弹 (高爆弹)。</RA_Make_33InchShell_HE.jobString>
+  <RA_Make_33InchShell_HE_HFuzed.label>制作 3.3 英寸炮弹 (空爆弹) x5</RA_Make_33InchShell_HE_HFuzed.label>
+  <RA_Make_33InchShell_HE_HFuzed.description>制作 5 发 3.3 英寸炮弹 (空爆弹)。</RA_Make_33InchShell_HE_HFuzed.description>
+  <RA_Make_33InchShell_HE_HFuzed.jobString>正在制作 3.3 英寸炮弹 (空爆弹)。</RA_Make_33InchShell_HE_HFuzed.jobString>
+  <RA_Make_33InchShell_Incendiary.label>制作 3.3 英寸炮弹 (燃烧弹) x5</RA_Make_33InchShell_Incendiary.label>
+  <RA_Make_33InchShell_Incendiary.description>制作 5 发 3.3 英寸炮弹 (燃烧弹)。</RA_Make_33InchShell_Incendiary.description>
+  <RA_Make_33InchShell_Incendiary.jobString>正在制作 3.3 英寸炮弹 (燃烧弹)。</RA_Make_33InchShell_Incendiary.jobString>
+  <RA_Make_33InchShell_EMP.label>制作 3.3 英寸炮弹 (电磁脉冲弹) x5</RA_Make_33InchShell_EMP.label>
+  <RA_Make_33InchShell_EMP.description>制作 5 发 3.3 英寸炮弹 (电磁脉冲弹)。</RA_Make_33InchShell_EMP.description>
+  <RA_Make_33InchShell_EMP.jobString>正在制作 3.3 英寸炮弹 (电磁脉冲弹)。</RA_Make_33InchShell_EMP.jobString>
+  <RA_Make_33InchShell_Firefoam.label>制作 3.3 英寸炮弹 (灭火泡沫弹) x5</RA_Make_33InchShell_Firefoam.label>
+  <RA_Make_33InchShell_Firefoam.description>制作 5 发 3.3 英寸炮弹 (灭火泡沫弹)。</RA_Make_33InchShell_Firefoam.description>
+  <RA_Make_33InchShell_Firefoam.jobString>正在制作 3.3 英寸炮弹 (灭火泡沫弹)。</RA_Make_33InchShell_Firefoam.jobString>
+  <RA_Make_33InchShell_Smoke.label>制作 3.3 英寸炮弹 (烟雾弹) x5</RA_Make_33InchShell_Smoke.label>
+  <RA_Make_33InchShell_Smoke.description>制作 5 发 3.3 英寸炮弹 (烟雾弹)。</RA_Make_33InchShell_Smoke.description>
+  <RA_Make_33InchShell_Smoke.jobString>正在制作 3.3 英寸炮弹 (烟雾弹)。</RA_Make_33InchShell_Smoke.jobString>
+  <RA_Make_33InchShell_Toxic.label>制作 3.3 英寸炮弹 (毒气弹) x5</RA_Make_33InchShell_Toxic.label>
+  <RA_Make_33InchShell_Toxic.description>制作 5 发 3.3 英寸炮弹 (毒气弹)。</RA_Make_33InchShell_Toxic.description>
+  <RA_Make_33InchShell_Toxic.jobString>正在制作 3.3 英寸炮弹 (毒气弹)。</RA_Make_33InchShell_Toxic.jobString>
+  <RA_Make_33InchShell_Deadlife.label>制作 3.3 英寸炮弹 (死灵尘弹) x5</RA_Make_33InchShell_Deadlife.label>
+  <RA_Make_33InchShell_Deadlife.description>制作 5 发 3.3 英寸炮弹 (死灵尘弹)。</RA_Make_33InchShell_Deadlife.description>
+  <RA_Make_33InchShell_Deadlife.jobString>正在制作 3.3 英寸炮弹 (死灵尘弹)。</RA_Make_33InchShell_Deadlife.jobString>
+</LanguageData>
