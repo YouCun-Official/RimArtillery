@@ -57,7 +57,7 @@
         <minRange>38</minRange>
         <range>920</range>
         <burstShotCount>1</burstShotCount>
-        <soundCast>Mortar_LaunchA</soundCast>
+        <soundCast>RA_Sound_Fire_M198_155mm</soundCast>
         <muzzleFlashScale>25</muzzleFlashScale>
         <targetParams>
           <canTargetLocations>true</canTargetLocations>

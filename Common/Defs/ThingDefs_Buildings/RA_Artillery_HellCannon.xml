@@ -46,7 +46,7 @@
         <minRange>14</minRange>
         <range>180</range>
         <burstShotCount>1</burstShotCount>
-        <soundCast>Mortar_LaunchA</soundCast>
+        <soundCast>RA_Sound_Fire_HellCannon</soundCast>
         <muzzleFlashScale>18</muzzleFlashScale>
         <targetParams>
           <canTargetLocations>true</canTargetLocations>

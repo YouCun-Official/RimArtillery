@@ -134,7 +134,7 @@
           <minRange>40</minRange>
           <range>850</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_M1897_75mm</soundCast>
           <muzzleFlashScale>16</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -235,7 +235,7 @@
           <minRange>35</minRange>
           <range>650</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_QF18Pdr_33Inch</soundCast>
           <muzzleFlashScale>16</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -336,7 +336,7 @@
           <minRange>30</minRange>
           <range>720</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_FH9809_105mm</soundCast>
           <muzzleFlashScale>18</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -438,7 +438,7 @@
           <minRange>42</minRange>
           <range>900</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_M1917_155mm</soundCast>
           <muzzleFlashScale>24</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -545,7 +545,7 @@
           <minRange>18</minRange>
           <range>460</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_leIG18_75mm</soundCast>
           <muzzleFlashScale>14</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -652,7 +652,7 @@
           <minRange>14</minRange>
           <range>360</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_Type92_70mm</soundCast>
           <muzzleFlashScale>12</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -754,7 +754,7 @@
           <minRange>36</minRange>
           <range>860</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_M30_122mm</soundCast>
           <muzzleFlashScale>21</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -856,7 +856,7 @@
           <minRange>34</minRange>
           <range>880</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_leFH18_105mm</soundCast>
           <muzzleFlashScale>19</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -958,7 +958,7 @@
           <minRange>32</minRange>
           <range>900</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_QF25Pdr_345Inch</soundCast>
           <muzzleFlashScale>17</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1060,7 +1060,7 @@
           <minRange>32</minRange>
           <range>860</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_M101_105mm</soundCast>
           <muzzleFlashScale>19</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1162,7 +1162,7 @@
           <minRange>46</minRange>
           <range>1050</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_ML20_152mm</soundCast>
           <muzzleFlashScale>25</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1269,7 +1269,7 @@
           <minRange>26</minRange>
           <range>860</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_Mod56_105mm</soundCast>
           <muzzleFlashScale>18</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1371,7 +1371,7 @@
           <minRange>34</minRange>
           <range>1020</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_D30_122mm</soundCast>
           <muzzleFlashScale>21</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1473,7 +1473,7 @@
           <minRange>42</minRange>
           <range>1200</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_FH70_155mm</soundCast>
           <muzzleFlashScale>25</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1575,7 +1575,7 @@
           <minRange>42</minRange>
           <range>1180</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_M198_155mm</soundCast>
           <muzzleFlashScale>25</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1677,7 +1677,7 @@
           <minRange>46</minRange>
           <range>1500</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_FH2000_155mm</soundCast>
           <muzzleFlashScale>28</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1784,7 +1784,7 @@
           <minRange>40</minRange>
           <range>1350</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_M777_155mm</soundCast>
           <muzzleFlashScale>26</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1891,7 +1891,7 @@
           <minRange>38</minRange>
           <range>1350</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_AH4_155mm</soundCast>
           <muzzleFlashScale>26</muzzleFlashScale>
           <circularError>1</circularError>
           <indirectFirePenalty>0.2</indirectFirePenalty>
@@ -1993,7 +1993,7 @@
           <minRange>70</minRange>
           <range>2000</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_ParisGun_210mm</soundCast>
           <muzzleFlashScale>34</muzzleFlashScale>
           <circularError>2.4</circularError>
           <indirectFirePenalty>0.42</indirectFirePenalty>
@@ -2094,7 +2094,7 @@
           <minRange>80</minRange>
           <range>1600</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_SchwererGustav_800mm</soundCast>
           <muzzleFlashScale>45</muzzleFlashScale>
           <circularError>1.8</circularError>
           <indirectFirePenalty>0.35</indirectFirePenalty>
@@ -2195,7 +2195,7 @@
           <minRange>40</minRange>
           <range>960</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_B4_203mm</soundCast>
           <muzzleFlashScale>28</muzzleFlashScale>
           <circularError>1.3</circularError>
           <indirectFirePenalty>0.26</indirectFirePenalty>
@@ -2295,7 +2295,7 @@
           <minRange>28</minRange>
           <range>420</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_Type98_320mm</soundCast>
           <muzzleFlashScale>32</muzzleFlashScale>
           <circularError>3.0</circularError>
           <indirectFirePenalty>0.50</indirectFirePenalty>
@@ -2396,7 +2396,7 @@
           <minRange>56</minRange>
           <range>1800</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_Koksan_170mm</soundCast>
           <muzzleFlashScale>27</muzzleFlashScale>
           <circularError>1.15</circularError>
           <indirectFirePenalty>0.24</indirectFirePenalty>
@@ -2497,7 +2497,7 @@
           <minRange>28</minRange>
           <range>1000</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_2S4Tyulpan_240mm</soundCast>
           <muzzleFlashScale>30</muzzleFlashScale>
           <circularError>1.05</circularError>
           <indirectFirePenalty>0.22</indirectFirePenalty>
@@ -2598,7 +2598,7 @@
           <minRange>52</minRange>
           <range>1650</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_2S7Pion_203mm</soundCast>
           <muzzleFlashScale>31</muzzleFlashScale>
           <circularError>1.0</circularError>
           <indirectFirePenalty>0.21</indirectFirePenalty>
@@ -2698,7 +2698,7 @@
           <minRange>44</minRange>
           <range>640</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_KarlGerat_600mm</soundCast>
           <muzzleFlashScale>38</muzzleFlashScale>
           <circularError>2.0</circularError>
           <indirectFirePenalty>0.38</indirectFirePenalty>
@@ -2803,7 +2803,7 @@
           <minRange>16</minRange>
           <range>220</range>
           <burstShotCount>1</burstShotCount>
-          <soundCast>Mortar_LaunchA</soundCast>
+          <soundCast>RA_Sound_Fire_HellCannon</soundCast>
           <muzzleFlashScale>18</muzzleFlashScale>
           <circularError>3.2</circularError>
           <indirectFirePenalty>0.52</indirectFirePenalty>
